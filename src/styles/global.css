@@ -410,6 +410,11 @@ textarea { resize: vertical; }
   padding: 1rem 0;
   font-style: italic;
 }
+.body-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
 .intro-img {
   width: 40%;
   text-align: center;

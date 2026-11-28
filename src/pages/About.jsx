@@ -25,8 +25,6 @@ function About() {
             </div>
             <p dangerouslySetInnerHTML={{ __html: about.introduction.text2 }} />
           </div>
-          <div className="body-text">
-          </div>
         </div>
       </div>
       <div className="about-cont">
@@ -38,7 +36,7 @@ function About() {
           <div className="body-text">
             {siteConfig.about2.paragraphs && siteConfig.about2.paragraphs.slice(0,2).map((paragraph) => {
               return (
-                <div key={paragraph.id}>
+                <div key={paragraph.id} className="about-paragraph">
                   {paragraph.title && <h3>{paragraph.title}</h3>}
                   <p key={paragraph.title} dangerouslySetInnerHTML={{ __html: paragraph.text }} />
                 </div>
@@ -56,7 +54,7 @@ function About() {
           <div className="body-text">
             {siteConfig.about2.paragraphs && siteConfig.about2.paragraphs.slice(2).map((paragraph) => {
               return (
-                <div key={paragraph.id}>
+                <div key={paragraph.id} className="about-paragraph">
                   {paragraph.title && <h3>{paragraph.title}</h3>}
                   <p key={paragraph.title} dangerouslySetInnerHTML={{ __html: paragraph.text }} />
                 </div>

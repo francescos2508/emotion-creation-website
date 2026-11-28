@@ -1,11 +1,12 @@
 const siteConfig = {
   name: "Emotion & Creation",
-  profession: "Art Therapist & Educator",
+  profession: "Art Therapy & Education",
   tagline: "Give shape to your emotions",
   introduction: "<strong>Emotion & Creation</strong> is born as a project to work alongside children's creativity. It is based on the principles of Art Therapy and Process-based art. Our main goal is to provide a safe space for each child to develop and explore their inner creative worlds.",
   image: '/img/home.png',
+  
   homeabout: {
-    phrase: 'Knowing children from all around the world',
+    phrase: 'learning from around the world',
     buttonText: 'Know more about my story',
   },
 
@@ -57,7 +58,7 @@ const siteConfig = {
       {
         id: 1,
         title: 'Mexico...',
-        text: 'I was born in Guadalajara, Mexico, and since my childhood I have always been a curious and sensitive person who wanders and wonders through her world. Being raised in Mexico allowed me to understand that creativity is everywhere if you know where to look at. I have been working with children since I was 19 years old. I did school support, English teaching and after school workshops, always starting from the idea that a personalized approach was the best way to help children. This has allowed me to explore and understand children\'s capabilities and needs. ',
+        text: 'I was born in Guadalajara, Mexico, and since my childhood I have always been a curious and sensitive person who wanders and wonders through her world. Being raised in Mexico allowed me to understand that creativity is everywhere if you know where to look at. I have been working with children since I was 19 years old. I did school support, English teaching and after-school workshops, always starting from the idea that a personalized approach was the best way to help children. This has allowed me to explore and understand children\'s capabilities and needs. ',
       },
       {
         id: 2,
