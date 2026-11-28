@@ -1,0 +1,57 @@
+1. ¿Cuál es el objetivo principal de tu página web?
+Por ejemplo: presentar tu negocio, promocionar un servicio, vender productos o recibir reservas.
+
+-presentar mi negocio
+-promocionar un servicio
+
+2. ¿Qué contenidos te gustaría incluir?
+Por ejemplo: inicio, sobre mí/nosotros, servicios, precios, portfolio, reseñas o contacto. Si todavía no lo tienes claro, podemos definirlo juntos.
+ 
+-sobre mí
+-¿qué es arteterapia? 
+-servicios 
+-reseñas
+-fotos
+
+3. ¿Qué funcionalidades necesitas?
+Por ejemplo: formulario de contacto, enlace a WhatsApp, reservas, galería de fotos o pagos online. Si solo necesitas una página web informativa, también puedes indicarlo.
+
+-enlace a Whatsapp 
+-galería de fotos 
+
+4. ¿A quién va dirigida la página web y qué quieres transmitir?
+¿Quiénes son tus potenciales clientes? ¿Qué impresión quieres transmitir y qué te gustaría que hicieran después de visitar la página web?
+
+-a familias 
+-a colegios 
+
+Quiero transmitir seguridad del espacio, me gustaría que visitaran el perfil de IG también e hicieran preguntas. 
+
+5. ¿Ya tienes material para incluir en la página web?
+Por ejemplo: logotipo, textos, fotografías, vídeos, paleta de colores u otros contenidos. También puedes indicar qué materiales necesitas preparar todavía.
+
+Cuento con: 
+-fotografías 
+-videos 
+
+6. ¿Ya tienes un dominio propio?
+Por ejemplo: nombredeactividad.com. Si todavía no tienes uno, podemos valorar las opciones juntos.
+
+No tengo dominio propio
+
+7. ¿Tienes alguna referencia para el estilo visual?
+Por ejemplo: páginas web que te gusten, tipografías, colores, imágenes o ejemplos del estilo que te gustaría conseguir.
+
+(Me gusta el orden) 
+https://psychologypartnersgroup.com/art-therapy
+
+
+
+palette colori:
+
+#9a479d morado
+#d35290 rosa
+#f79164 naranja
+#fcdb85 amarillo
+#7eb880 verde claro
+#256351 verde obscuro

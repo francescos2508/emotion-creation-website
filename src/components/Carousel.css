@@ -1,0 +1,116 @@
+.carousel {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    place-items: center;
+}
+.carousel-track {
+    display: flex;
+    width: 100%;
+    transition: transform 300ms ease-in-out;
+    margin-bottom: 0.5rem;
+}
+/* .carousel-slide {
+    flex: 0 0 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+    box-sizing: border-box;
+} */
+ .carousel-page {
+    display: flex;
+    flex: 0 0 100%;
+    width: 100%;
+    justify-content: center;
+}
+.carousel-slide {
+    /* flex: 0 0 calc(100% / var(--slideimgs));
+    min-width: 0; */
+    padding: 0 2px;
+    max-width: fit-content;
+}
+.carousel-slide img {
+    display: block;
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.carousel-commands {
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    bottom: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: opacity 200ms ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  .carousel-track {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .carousel-commands {
+    transition: none;
+    opacity: 1;
+  }
+}
+.carousel-index {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+}
+.carousel-dot {
+    border-radius: 100%;
+    aspect-ratio: 1;
+    cursor: pointer;
+    border: 2px solid var(--text);
+}
+.carousel-dot.active {
+    background-color: var(--text);
+}
+.carousel-arrow {
+    display: flex;
+    color: var(--text);
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+@media (max-width: 768px) {
+    .carousel-track {
+        margin-bottom: 0;
+    }
+    .carousel-commands {
+        position: relative;
+        bottom: 0;
+        opacity: 1!important;
+    }
+}
+.carousel-lightbox {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(40, 40, 40, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.carousel-lightbox img {
+    margin-top: 40px;
+    max-width: 90vw;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 10px;
+}
+.carousel-lightbox-cmd {
+    position: absolute;
+    top: 20px;
+    right: 10px;
+}
+.carousel-close, .carousel-download {
+    background: transparent;
+    border: none;
+    color: white!important;
+    cursor: pointer;
+}
