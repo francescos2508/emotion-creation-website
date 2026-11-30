@@ -1,9 +1,41 @@
+:root {
+  /* Font */
+  --font-sb: 'Schoolbell', cursive;
+  --font-text: 'Lato', sans-serif;
+
+  /* Font size */
+  --text-small: 0.75rem;
+  --text-normal: 1rem;
+  --text-large: 1.25rem;
+
+  --title-small: 1.5rem;
+  --title-medium: 2rem;
+  --title-large: 2.5rem;
+  
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  
+  /* border-radius */
+  --img-radius: 3rem;
+
+  /* map colors */
+  --mexico: rgba(31, 174, 53, 0.65);
+  --iceland: rgba(143, 157, 239, 0.85);
+  --barcelona: rgba(239, 161, 65, 0.87);
+  --asia: rgba(46, 180, 203, 0.736);
+  --mx-green: rgba(39, 203, 64, 0.819);
+  --mx-red: rgba(212, 39, 33, 0.777);
+}
+
 * {
   box-sizing: border-box;
 }
 body {
   margin: 0;
-  font-family: 'Short Stack', 'Times New Roman', sans-serif;
+  font-family: 'Lato', 'Times New Roman', sans-serif;
   color: var(--text);
   background: var(--background);
   font-size: 1.2rem;
@@ -15,6 +47,35 @@ main.home { padding: 0; }
 @media (max-width: 768px) {
   main { padding: 0.1rem 1rem; }
   main.home { padding: 0; }
+}
+.title {
+  font-family: 'Schoolbell';
+}
+.row-reverse {
+  flex-direction: row-reverse;
+}
+.bg-mexico {
+  position: relative;
+  isolation: isolate;
+}
+.bg-mexico::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 20% 40% at 30% 40%,
+      var(--mx-green),
+      transparent 100%),
+    radial-gradient(ellipse 20% 40% at 50% 50%,
+      var(--background),
+      transparent 100%),
+    radial-gradient(ellipse 20% 40% at 70% 60%,
+      var(--mx-red),
+      transparent 100%),
+    var(--background);
+  filter: blur(20px)
 }
 .home-body {
   padding: 5rem 0;
@@ -48,7 +109,7 @@ main.home { padding: 0; }
 }
 .home-body .home-phrase-pic {
   flex: 1;
-  text-align: center;
+  place-items: center;
 }
 .home-body .home-phrase-p {
   flex: 1;
@@ -62,14 +123,37 @@ main.home { padding: 0; }
 }
 .home-body .home-phrase-pic img {
   max-height: 20rem;
-  border-radius: 3rem;
+  border-radius: var(--img-radius);
 }
 .home-about {
   margin: 5rem 0;
 }
 .map-cont {
-  width: 80%;
+  width: 70%;
   place-self: center;
+  position: relative;
+}
+.map-cont::before {
+  background:
+    radial-gradient(ellipse 23% 30% at 20% 50%,
+      var(--mexico),
+      transparent 100%),
+    radial-gradient(ellipse 15% 20% at 40% 15%,
+      var(--iceland),
+      transparent 100%),
+    radial-gradient(ellipse 30% 30% at 40% 55%,
+      var(--barcelona),
+      transparent 100%),
+    radial-gradient(ellipse 23% 30% at 75% 50%,
+      var(--asia),
+      transparent 100%),
+    var(--background);
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  filter: blur(20px)
 }
 .map-cont img {
   width: 100%;
@@ -88,8 +172,8 @@ main.home { padding: 0; }
   align-items: center;
 }
 .art-resume-cont .art-resume svg {
-  width: 4rem;
-  height: 4rem;
+  width: 4.5rem;
+  height: 4.5rem;
 }
 .home-phrase-cont {
   display: flex;
@@ -122,11 +206,24 @@ main.home { padding: 0; }
 .doodle-block .doodle {
   transform: rotate(0deg)!important;
 }
+.zoom-in img, .bounce {
+  transition: transform 0.5s ease;
+}
+.zoom-in img:hover, .bounce:hover {
+  transform: scale(1.1);
+}
+.zoom-in {
+  overflow: hidden;
+  display: block;
+  border-radius: var(--img-radius);
+  isolation: isolate;
+}
 .home-title {
-  font-size: 2.5rem;
+  font-size: 3rem;
   text-align: center;
   font-weight: 700;
   margin-bottom: 2rem;
+  font-family: 'Schoolbell';
 }
 .home-services-divider-top {
   background-color: var(--primary);
@@ -163,17 +260,18 @@ main.home { padding: 0; }
   max-height: 20rem;
   display: block;
   object-fit: cover;
-  aspect-ratio: 3.5 / 4;
-  border-radius: 3rem;
+  aspect-ratio: 1 / 1;
+  border-radius: 100%;
   transition: transform 0.4s;
 }
 .home-service-card img:hover {
   transform: translateY(-5px);
 }
 .home-service-card span.home-service-title {
-  font-size: 2rem;
+  font-size: 1.8rem;
   font-weight: 700;
   margin: 1rem 0;
+  text-align: center;
 }
 @media (max-width: 768px) {
   .home-services-cont {
@@ -215,11 +313,11 @@ a { text-decoration: none; }
   position: relative;
 }
 .hero-tagline {
-  font-family: 'Schoolbell';
   font-size: clamp(3.5rem, 8vw, 7rem);
   width: 100%;
   text-align: center;
   color: var(--background);
+  padding: 0 5rem;
 }
 .hero-background {
   position: absolute;
@@ -383,50 +481,77 @@ textarea { resize: vertical; }
 .about-cont {
   display: flex;
   gap: 0.5rem;
-  margin-bottom: 5rem;
+  padding: var(--spacing-lg) 0;
 }
-.about-cont:nth-child(odd) {
-  flex-direction: row-reverse;
+.about-story-cont {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  margin: var(--spacing-lg) 0;
+}
+.about-story-text-cont {
+  display: flex;
+  gap: var(--spacing-sm);
+  padding: 0 var(--spacing-md);
+}
+.about-paragraph {
+  flex: 1;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--img-radius);
 }
 .about-img-cont {
-  width: auto;
-  width: 70%;
+  width: 100%;
+  max-width: 40%;
+  border-radius: 52% 48% 46% 54% / 42% 46% 54% 58%;
+  margin: 0 5%;
+  aspect-ratio: 4 / 5;
 }
 .about-img-cont img {
   width: 100%;
-  max-height: 100vh;
+  height: 100%;
   object-fit: cover;
-  border-radius: 3rem;
+  display: block;
 }
 .about-text-cont {
   width: 100%;
   text-align: justify;
+  padding: 5%;
+  display: flex;
+  align-items: center;
+}
+.about-text-cont .helloiam {
+  font-size: 2.5rem;
+  font-weight: 700;
 }
 .about-text-cont .profession {
-  font-size: 3rem;
-  min-height: 8rem;
-}
-.about-text-cont .intro-mantra {
-  padding: 1rem 0;
-  font-style: italic;
+  font-size: 2.5rem;
+  font-weight: 700;
+  /* min-height: 8.5rem; */
 }
 .body-text {
   display: flex;
   flex-direction: column;
   gap: 2rem;
 }
-.intro-img {
-  width: 40%;
-  text-align: center;
-}
 .intro-text {
   width: 100%;
   text-align: justify;
 }
+.intro-text .mywork {
+  background-color: var(--primary);
+  border-radius: var(--img-radius);
+  padding: var(--spacing-sm) var(--spacing-md);
+  margin: 10% 0;
+}
+.intro-mantra {
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  font-size: var(--title-medium);
+  margin: var(--spacing-md) 0;
+  align-items: flex-end;
+}
 @media (max-width: 768px) {
-  .intro-img {
-    width: 100%;
-  }
   .intro-text {
     width: 100%;
     text-align: justify;
@@ -454,7 +579,7 @@ textarea { resize: vertical; }
 }
 .service-placeholder-cont {
   color: var(--primary);
-  border-radius: 3rem;
+  border-radius: var(--img-radius);
   width: 100%;
   display: flex;
   justify-content: center;
@@ -465,28 +590,28 @@ textarea { resize: vertical; }
   aspect-ratio: 16 / 9;
   height: 15rem;
   border: 3px solid var(--primary);
-  border-radius: 3rem;
+  border-radius: var(--img-radius);
   display: flex;
   justify-content: center;
   align-items: center;
 }
 .service-picture-part {
   width: 100%;
+  place-items: center;
 }
 .service-pic {
   position: relative;
   isolation: isolate;
   display: flex;
   justify-content: center;
-  padding: 2rem;
+  max-height: 30rem;
 }
 .service-img {
-  max-height: 20rem;
-  max-width: 80%;
+  height: 100%;
+  width: 100%;
   display: block;
   object-fit: cover;
-  border-radius: 3rem;
-  padding: 1rem;
+  border-radius: var(--img-radius);
 }
 .image-shape {
   position: absolute;
@@ -505,18 +630,23 @@ textarea { resize: vertical; }
   width: 100%;
 }
 .service-title {
-  font-size: 2rem;
+  font-size: 2.6rem;
   font-weight: 700;
   margin-bottom: 0.5rem;
+  font-family: 'Schoolbell';
+}
+.service-desc {
+  text-align: justify;
 }
 ul.service-list {
   list-style-type: none;
-  width: 80%;
   align-self: center;
+  margin-top: 2rem;
 }
 ul.service-list li {
   display: flex;
-  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
 }
 .services-cta {
   margin-top: 5rem;
@@ -546,7 +676,7 @@ ul.service-list li {
   max-height: 100vh;
   width: 100%;
   object-fit: cover;
-  border-radius: 3rem;
+  border-radius: var(--img-radius);
 }
 .single-service-pic {
   width: 100%;
@@ -583,7 +713,7 @@ ul.single-service-list li {
   /* background-color: var(--primary); */
   display: flex;
   align-items: center;
-  border-radius: 3rem;
+  border-radius: var(--img-radius);
   width: 50%;
   /* place-self: end; */
   border: 2px solid var(--text);
@@ -599,23 +729,17 @@ ul.single-service-list li {
 .single-service-description .right-part img {
   max-height: 20rem;
   display: block;
-  border-radius: 3rem;
+  border-radius: var(--img-radius);
 }
 .typing-effect {
   display: inline;
   text-align: left;
   white-space: pre-line;
+  font-family: 'Schoolbell';
 }
 .typing-marker {
   display: inline-block;
   animation: cursor-blink 1s steps(2, start) infinite;
-}
-@media (max-width: 768px) {
-  .typing-title { 
-    min-height: 5rem;
-    display: flex;
-    align-items: center;
-  }
 }
 @keyframes cursor-blink {
   to {
@@ -759,7 +883,7 @@ ul.single-service-list li {
   break-inside: avoid;
   margin-bottom: 1rem;
   overflow: hidden;
-  border-radius: 3rem;
+  border-radius: var(--img-radius);
   position: relative;
   background: rgba(0, 0, 0, 0.8);
 }
@@ -768,7 +892,7 @@ ul.single-service-list li {
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 3rem;
+  border-radius: var(--img-radius);
   opacity: 1;
   transition: opacity 250ms;
 }
@@ -858,7 +982,7 @@ ul.single-service-list li {
   white-space: nowrap;
 }
 .hand-underline::after {
-  content: "";
+  /* content: ""; */
   position: absolute;
   left: -2%;
   bottom: -0.12em;
@@ -867,9 +991,6 @@ ul.single-service-list li {
   border-bottom: 2px solid currentColor;
   border-radius: 0 100%;
   transform: rotate(-1deg);
-}
-.art-therapy-cont {
-  
 }
 .art-therapy-cont .subtitle {
   font-size: 2.5rem;

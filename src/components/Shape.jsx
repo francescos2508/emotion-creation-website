@@ -34,6 +34,7 @@ export default function Shape({shape, orientation, color = 'var(--text)', positi
         paintSplash: (<><path {...common} d="M49 18 Q57 10 62 24 Q67 34 77 28 Q89 22 86 37 Q83 47 94 51 Q103 58 89 65 Q79 70 85 81 Q88 94 74 88 Q62 82 57 94 Q49 103 43 89 Q39 78 28 85 Q15 92 17 77 Q20 66 8 62 Q-1 55 13 47 Q25 41 19 31 Q15 17 30 23 Q42 28 49 18Z"   /><circle cx="12" cy="17" r="4" fill={color} /><circle cx="91" cy="12" r="3" fill={color} /><circle cx="94" cy="94" r="4" fill={color} /></>),
         paintBrush2: (<><path {...common} d="M27 72 L69 20 Q73 15 78 20 L82 24 Q86 28 81 33 L39 81 Q32 84 27 72Z" /><path {...common} d="M27 72 Q18 76 15 87 Q26 83 39 81 Q35 74 27 72Z" /><path {...common} d="M27 72 L39 81 M69 20 L81 33 M73 25 L78 29" /></>),
         paintBrush: (<><path {...common} d="M35 65 L69 20 Q73 15 78 20 L82 24 Q86 28 81 33 L47 76 Q40 80 35 65Z" /><path {...common} d="M35 65 Q25 64 17 73 Q10 81 9 91 Q21 87 33 83 Q43 80 47 76 Q42 68 35 65Z" /><path {...common} d="M35 65 Q40 69 47 76 M69 20 L81 33 M73 25 L78 29 M17 73 Q25 76 33 83" /></>),
+        quote: (<><path {...common} d="M30 28 Q27 35 29 43" /><path {...common} d="M48 25 Q44 34 47 41" /></>),
     };
 
     return (

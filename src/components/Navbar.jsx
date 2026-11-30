@@ -30,6 +30,15 @@ function Navbar() {
 
   return (
     <header className="navbar">
+      <nav className="navbar-brand">
+        <NavLink to="/">
+          <span className='nav-name'>{siteConfig.name}</span>
+          <div>
+            <span className='nav-profession'>{siteConfig.profession}</span>
+          </div>
+
+        </NavLink>
+      </nav>
       <nav className="navbar-links">
         {isOpen && (
           <div className={`nav-overlay ${isClosing ? 'closing' : ''}`} onClick={() => setIsOpen(false)}>
@@ -49,21 +58,11 @@ function Navbar() {
         )}
         <nav className='navbar-menu-icon' onClick={toggleMenu}><Menu /></nav>
       </nav>
-      <nav className="navbar-brand">
-        <NavLink to="/">
-          <span className='nav-name'>{siteConfig.name}</span>
-          <div style={{textAlign: 'center'}}>
-            <span className='nav-profession'>{siteConfig.profession}</span>
-            {/* <span className='marker'>|</span> */}
-            {/* <span className='nav-profession'><TypingEffect words={words} /></span> */}
-          </div>
+      
 
-        </NavLink>
-      </nav>
-
-      <nav className='navbar-contact'>
+      {/* <nav className='navbar-contact'>
         <Button text={siteConfig.contactbtn} to={'/contact'} />
-      </nav>
+      </nav> */}
 
       {/* <nav className='lng-links'>
         <LanguageSelector />

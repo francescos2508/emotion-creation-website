@@ -1,7 +1,7 @@
 const siteConfig = {
   name: "Emotion & Creation",
-  profession: "Art Therapy & Education",
-  tagline: "Give shape to your emotions",
+  profession: "Art Therapy and Education",
+  tagline: "Giving shape to their emotions",
   introduction: "<strong>Emotion & Creation</strong> is born as a project to work alongside children's creativity. It is based on the principles of Art Therapy and Process-based art. Our main goal is to provide a safe space for each child to develop and explore their inner creative worlds.",
   image: '/img/home.png',
   
@@ -22,7 +22,7 @@ const siteConfig = {
   navigation: [
     // { label: "Home", path: "/" },
     { label: "Why Art Therapy?", path: "/arttherapy" },
-    { label: "Approaches", path: "/services" },
+    { label: "How I work", path: "/services" },
     { label: "About Me", path: "/about" },
     { label: "Gallery", path: "/gallery" },
     // { label: "Reviews", path: "/reviews" },
@@ -45,11 +45,11 @@ const siteConfig = {
 
   about2: {
     introduction: {
-      helloiam: 'Hello, I\'m an',
-      profession1: 'Art Therapist &',
-      profession2: 'Educator',
+      helloiam: 'Hello, I\'m Regina,',
+      profession1: 'Art Therapist & Educator',
+      // profession2: 'Educator',
       text: 'I believe that we are all artists waiting to have a safe space to explore.',
-      text2: '<strong>My work:</strong> Art therapy from a humanistic approach based on Expressive Arts Therapy and Process-based art. Educator with an international and neurodivergent perspective. ',
+      text2: '<strong class="title">My work</strong><br><br> Art therapy from a humanistic approach based on Expressive Arts Therapy and Process-based art. Educator with an international and neurodivergent perspective. ',
       image: '/img/about-me-1.webp',
       image2: '/img/about-me-2.webp',
       image3: '/img/about-me-3.webp',
@@ -58,25 +58,33 @@ const siteConfig = {
       {
         id: 1,
         title: 'Mexico...',
+        bgName: 'mexico',
         text: 'I was born in Guadalajara, Mexico, and since my childhood I have always been a curious and sensitive person who wanders and wonders through her world. Being raised in Mexico allowed me to understand that creativity is everywhere if you know where to look at. I have been working with children since I was 19 years old. I did school support, English teaching and after-school workshops, always starting from the idea that a personalized approach was the best way to help children. This has allowed me to explore and understand children\'s capabilities and needs. ',
       },
       {
         id: 2,
         title: '...Iceland...',
+        bgName: 'iceland',
         text: 'In 2021 I moved to Reykjavík, Iceland, to study International Studies in Education. I lived for three years in the land of fire and ice, there I could learn the values of an ancient culture, the resilience of their people and how, from a young age, Icelanders find a sense of belonging in art.',
       },
       {
         id: 3,
         title: '...and now Barcelona!',
+        bgName: 'barcelona',
         text: 'After graduating, I started my master\'s degree in Art Therapy in Barcelona, Spain. Here is where I have found a home, surrounded by the beauty of its city landscapes, the artistic community and the opportunities it brings for families and their children.',
       },
       {
         id: 4,
         title: '',
-        text: 'My career decisions have been taken with one purpose in mind: To allow children to discover the world on their own terms. I have always seen the power of autonomy, inquisitive learning and self discovery as tools to shape bright minds. As an educator I see the need for non-directive spaces, where children can rely on their decisions, trust their environment and express freely.',
+        text: 'My career decisions have been taken with one purpose in mind: To allow children to discover the world on their own terms.',
       },
       {
         id: 5,
+        title: '',
+        text: 'I have always seen the power of autonomy, inquisitive learning and self discovery as tools to shape bright minds. As an educator I see the need for non-directive spaces, where children can rely on their decisions, trust their environment and express freely.',
+      },
+      {
+        id: 6,
         title: '',
         text: 'As an Art Therapist I build and protect the therapeutic bond I create with each little participant. I serve as facilitator, highly valuing observation, listening and encouraging. I consider myself a creative, energetic and passionate person, who enjoys being able to provide these spaces to everyone!',
       }
@@ -99,7 +107,7 @@ const siteConfig = {
     {
       slug: 'community-groups',
       title: "Group sessions",
-      description: "Kids from 3 to 10 are welcome in small groups of maximum 4 kids.",
+      description: "Group sessions are ideal for working on social and emotional development. The group acts as a microenvironment to help understand more of the child\'s experience in the outside world. The group's objectives will be determined by the participants\' needs.",
       infoperpoints: [
         '45-75 mins',
         'Inventing things to see',
@@ -111,7 +119,7 @@ const siteConfig = {
     {
       slug: 'at-school-workshops',
       title: "At-school workshops",
-      description: "Ask for more info",
+      description: "Creativity is essential for the development of healthy childhoods. At-school workshops are ideal for monthly sessions, where we can provide a space for expressive arts therapy exploration which is greatly beneficial for group dynamics.",
       infoperpoints: [
         '45-75 mins',
         'I don\'t know what to put here',
@@ -197,19 +205,19 @@ const siteConfig = {
     // phone: "+34 613 828 868",
     address: "Barcelona, Spain",
     instagram_link: 'https://www.instagram.com/emotionandcreation_',
-    whatsapp_link: 'https://wa.me/34685019310',
+    // whatsapp_link: '',
   },
 
   contactbtn : 'Contact',
   seemore: 'See more',
   contacttitle: 'Contact',
-  servicestitle: 'Approaches',
+  servicestitle: 'How I work',
   aboutmetitle: 'About me',
   arttherapytitle: 'Why Art Therapy?',
   contactme: {
-    title: 'LET\'S CREATE TOGETHER',
-    text: 'Any questions? Let me know!',
-    buttonText: 'Contact me →',
+    title: 'Curious about art therapy?',
+    // text: 'Any questions? Let me know!',
+    buttonText: 'Let\'s talk',
   }
 };
 

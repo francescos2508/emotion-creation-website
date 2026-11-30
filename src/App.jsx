@@ -10,6 +10,7 @@ import Reviews from './pages/Reviews.jsx';
 import Gallery from './pages/Gallery.jsx';
 import Contact from './pages/Contact.jsx';
 import ServicePage from './pages/ServicePage.jsx';
+import ClipPaths from './components/ClipPaths.jsx';
 
 
 function App() {
@@ -18,6 +19,7 @@ function App() {
       <div className="app">
         <ScrollToTop />
         <Navbar />
+        <ClipPaths />
 
         <div className="main-content">
           <Routes>
