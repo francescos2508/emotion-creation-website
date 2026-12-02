@@ -3,6 +3,7 @@ import TypingEffect from "../components/TypingEffect";
 import Reveal from "../components/Reveal";
 import useSiteConfig from "../hooks/useSiteConfig";
 import Shape from "../components/Shape";
+import Cta from "../components/Cta";
 
 function About() {
   const siteConfig = useSiteConfig();
@@ -29,7 +30,7 @@ function About() {
           <img className="about-img" alt={"Portrait of " + siteConfig.name} src={about.introduction.image} />
         </div>
       </div>
-      <div className="intro-mantra title">
+      <div className="intro-mantra title color-haze">
         <div className='doodle-block'><Shape shape='quote' /></div>
         <span dangerouslySetInnerHTML={{ __html: about.introduction.text }} />
         <div className='doodle-block'><Shape shape='quote' /></div>
@@ -38,7 +39,7 @@ function About() {
         <div className="home-title title">
           <span>My journey</span>
         </div>
-        <div className='map-cont'>
+        <div className='map-cont color-haze'>
           <img src='/icons/map-border.svg' />
         </div>
         <div className="about-story-text-cont">
@@ -73,10 +74,7 @@ function About() {
         </div>
       </div>
       <Reveal>
-        <section className="services-cta bg-mexico">
-          <h1 className="title">{siteConfig.contactme.title}</h1>
-          <Button text={siteConfig.contactme.buttonText} to="/contact" />
-        </section>
+        <Cta className='color-haze bg-mexico' title={siteConfig.contactme.title} buttonText={siteConfig.contactme.buttonText} to={'/contact'} />
       </Reveal>
     </main>
   );

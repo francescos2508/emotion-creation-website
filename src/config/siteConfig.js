@@ -10,14 +10,25 @@ const siteConfig = {
     buttonText: 'Know more about my story',
   },
 
-  theme: {
-    primary: "#ecb44d",
-    secondary: "#1b3a68",
-    background: "#F7F7F2",
-    text: "#3A78B6",
-    muted: "#858982",
-    accent: "#806080",
-  },
+  // theme: {
+    // primary: "#F5BDA2",
+    // secondary: "#4F6FC8",
+    // background: "#F8EFE6",
+    // text: "#3A78B6",
+    // muted: "#858982",
+    // accent: "#F9AECF",
+
+    // button: '#dec65e',
+    // mex: "#C9CE8C",
+    // ice: "#BBD4EA",
+
+    // primary: "#ecb44d",
+    // secondary: "#1b3a68",
+    // background: "#F7F7F2",
+    // text: "#3A78B6",
+    // muted: "#858982",
+    // accent: "#806080",
+  // },
 
   navigation: [
     // { label: "Home", path: "/" },
@@ -49,7 +60,7 @@ const siteConfig = {
       profession1: 'Art Therapist & Educator',
       // profession2: 'Educator',
       text: 'I believe that we are all artists waiting to have a safe space to explore.',
-      text2: '<strong class="title">My work</strong><br><br> Art therapy from a humanistic approach based on Expressive Arts Therapy and Process-based art. Educator with an international and neurodivergent perspective. ',
+      text2: '<h2><strong class="title">My work</strong></h2> Art therapy from a humanistic approach based on Expressive Arts Therapy and Process-based art. Educator with an international and neurodivergent perspective. ',
       image: '/img/about-me-1.webp',
       image2: '/img/about-me-2.webp',
       image3: '/img/about-me-3.webp',
@@ -201,10 +212,10 @@ const siteConfig = {
   ],
 
   contact: {
-    email: "regina.ledesma1612@gmail.com",
-    // phone: "+34 613 828 868",
+    email: "emotionandcreation@gmail.com",
     address: "Barcelona, Spain",
     instagram_link: 'https://www.instagram.com/emotionandcreation_',
+    instagram: '@emotionandcreation_'
     // whatsapp_link: '',
   },
 
@@ -216,7 +227,6 @@ const siteConfig = {
   arttherapytitle: 'Why Art Therapy?',
   contactme: {
     title: 'Curious about art therapy?',
-    // text: 'Any questions? Let me know!',
     buttonText: 'Let\'s talk',
   }
 };

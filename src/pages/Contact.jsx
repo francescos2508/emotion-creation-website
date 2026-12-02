@@ -15,26 +15,18 @@ function Contact() {
 
     return (
         <main>
-            <h2>{siteConfig.contacttitle}</h2>
-            <div className='contact-cont'>
+            <div className='contact-cont color-haze'>
                 <div className='contacts'>
-                    <h3>Do you want more information? <br/>I'll be glad to clarify all your doubts!</h3>
+                    <span className='contact-title title'>Curious about art therapy?<br />Let's talk.</span>
                     <div className='social-cont'>
                         {siteConfig.contact.instagram_link && <a href={siteConfig.contact.instagram_link} className='contact-info' target="_blank" rel="noreferrer">                    
                             <SiInstagram size={30} />
+                            {siteConfig.contact.instagram && <span dangerouslySetInnerHTML={{__html: siteConfig.contact.instagram}} />}
                         </a>}
-                        {siteConfig.contact.whatsapp_link && <a href={siteConfig.contact.whatsapp_link} className='contact-info' target="_blank" rel="noreferrer">
+                        {/* {siteConfig.contact.whatsapp_link && <a href={siteConfig.contact.whatsapp_link} className='contact-info' target="_blank" rel="noreferrer">
                             <SiWhatsapp size={30} />
-                        </a>}
+                        </a>} */}
                     </div>
-                    {siteConfig.contact.address && <div className='contact-info'>
-                        <MapPin size={20} />
-                        {siteConfig.contact.address}
-                    </div>}
-                    {/* {siteConfig.contact.email && <a href={'mailto:'+siteConfig.contact.email} className='contact-info' target="_blank" rel="noreferrer">                    
-                        <Mail size={20} />
-                        {siteConfig.contact.email}
-                    </a>} */}
                 </div>
                 <div className='cont-send-email'>
                     <form className='send-email' onSubmit={handleSubmit}>
@@ -44,7 +36,7 @@ function Contact() {
                         </div>
                         <div className='input-cont'>
                             <label htmlFor='body-text'>Your message (required)</label>
-                            <textarea id='body-text' value={text} onChange={(e) => setText(e.target.value)} required />
+                            <textarea id='body-text' rows={5} value={text} onChange={(e) => setText(e.target.value)} required />
                         </div>
                         {/* Honeypot */}
                         <input type="text" name="botcheck" style={{ display: "none" }} tabIndex="-1" autoComplete="off" />

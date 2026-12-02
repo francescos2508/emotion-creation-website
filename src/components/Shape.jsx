@@ -1,4 +1,4 @@
-export default function Shape({shape, orientation, color = 'var(--text)', position}) {
+export default function Shape({shape, orientation, color = 'var(--text)', position, rotate = false}) {
     const viewBox = orientation === 'portrait'
         ? '0 0 400 500'
         : '0 0 500 400';
@@ -38,7 +38,7 @@ export default function Shape({shape, orientation, color = 'var(--text)', positi
     };
 
     return (
-        <div className="doodle" style={position}>
+        <div className={`doodle${rotate ? ' rotate-on-scroll' : ''}`} style={position}>
             <svg viewBox="0 0 100 100">
                 {paths[shape]}
             </svg>

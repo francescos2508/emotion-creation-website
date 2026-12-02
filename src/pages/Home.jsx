@@ -39,17 +39,18 @@ function Home() {
                     </div>
                 </Reveal>
                 <Reveal>
-                    <Shape shape='flowerSmall' position={{top: 0, left: '5%'}}/>
-                    <Shape shape='flower' position={{bottom: 0, right: '20%'}}/>
-                    <div className='home-phrase-cont home-background'>
-                        <div className='home-phrase-pic'>
+                    <Shape shape='flowerSmall' position={{top: 0, left: '5%'}} rotate={true} />
+                    <Shape shape='flower' position={{bottom: 0, right: '20%'}} rotate={true} />
+                    <div className='home-phrase-cont color-haze'>
+                        {/* <div className='home-phrase-pic'>
                             <div className='zoom-in'>
                                 <img src='/img/frase-home.webp' />
                             </div>
-                        </div>
+                        </div> */}
                         <div className='home-phrase-p'>
                             <h2 className='title'>Accompanying each child to discover new worlds</h2>
                             <p className='text' dangerouslySetInnerHTML={{__html: siteConfig.introduction}} />
+                            <Button text={'Why Art Therapy?'} to={'/arttherapy'} />
                         </div>
                     </div>
                 </Reveal>
@@ -84,11 +85,17 @@ function Home() {
                         <span>{siteConfig.aboutmetitle}</span>
                     </div>
                     <div className='home-about-cont'>
-                        {/* <div className='map-cont'>
-                            <img src='/icons/map-border.svg' />
-                            <p style={{textAlign: 'center'}} dangerouslySetInnerHTML={{__html: siteConfig.homeabout.phrase}}/>
-                            <Button text={siteConfig.homeabout.buttonText} to={'/about'} />
-                        </div> */}
+                        <div className='home-about-img zoom-in'>
+                            <img src='/img/about-me-2.webp' />
+                        </div>
+                        <div className='home-about-body color-haze'>
+                            <div className='doodle-block'><Shape shape='quote' /></div>
+                            <div className='intro-mantra title'>
+                                <span className='home-mantra' dangerouslySetInnerHTML={{__html: siteConfig.about.introduction.text}} />
+                            </div>
+                            <div className='doodle-block' style={{justifySelf: 'flex-end'}}><Shape shape='quote' /></div>
+                            <Button text={'Know more about my story'} to={'/about'} />
+                        </div>
                     </div>
                 </div>
             </Reveal>

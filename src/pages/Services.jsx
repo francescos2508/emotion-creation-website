@@ -4,6 +4,7 @@ import Button from '../components/Button.jsx';
 import Reveal from '../components/Reveal.jsx';
 import useSiteConfig from '../hooks/useSiteConfig.js';
 import Shape from '../components/Shape.jsx';
+import Cta from '../components/Cta.jsx';
 
 function Services() {
   const siteConfig = useSiteConfig();
@@ -45,11 +46,7 @@ function Services() {
             </Reveal>
         )})}
         <Reveal>
-          <section className="services-cta">
-            <h2>{siteConfig.contactme.title}</h2>
-            <p>{siteConfig.contactme.text}</p>
-            <Button text={siteConfig.contactme.buttonText} to="/contact" />
-          </section>
+          <Cta className='services-cta' title={siteConfig.contactme.title} buttonText={siteConfig.contactme.buttonText} to={'/contact'} />
         </Reveal>
       </div>
     </main>

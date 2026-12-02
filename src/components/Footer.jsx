@@ -29,10 +29,10 @@ export default function Footer() {
                 <div className="footer-foot">
                     <div className="copyright">
                         <Copyright size={20} />
-                        <span>2026 Francesco Saramin</span>
+                        <span>2026 Emotion & Creation · Regina Ledesma Galicia</span>
                     </div>
                     <div className="powered-by">
-                        <span>Built with React</span>
+                        <span>Built by Francesco Saramin</span>
                     </div>
                 </div>
             </div>
