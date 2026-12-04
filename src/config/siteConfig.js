@@ -142,14 +142,15 @@ const siteConfig = {
   ],
 
   arttherapy: {
+    title: 'Why Art Therapy?',
     paragraph1: {subtitle: 'Art Therapy', text: 'Art therapy is a form of psychotherapeutic intervention that uses artistic media as a chanel of expression. It allows the participant to explore their inner and outside emotional worlds without the pressure of verbal expression. The objective in art therapy is never aesthetic creation or a finished product to show. The focus is on the creative process, what can be found and the awareness of mind-body connection.'},
     paragraph2: {subtitle: 'Process-based art', text: 'Process-based art considers above all the innate exploration and experience that artistic material can evoke. The experience comes before any results or final products.'},
-    paragraph3: {text: 'Emotion & Creation aims to provide a safe space where all children and families can feel comfortable and supported to explore their feelings and uniqueness. We celebrate each child\'s individuality, adapting creative experiences to their interests, preferences, sensory needs, and pace.'},
+    paragraph3: {subtitle: 'Emotion & Creation', text: 'Emotion & Creation aims to provide a safe space where all children and families can feel comfortable and supported to explore their feelings and uniqueness. We celebrate each child\'s individuality, adapting creative experiences to their interests, preferences, sensory needs, and pace.'},
     timeline: [
-      { title: 'A safe space', description: 'Creating a welcoming and supportive environment.' },
-      { title: 'Creative exploration', description: 'Experimenting with different materials and artistic techniques.' },
-      { title: 'Expression and reflection', description: 'Exploring what emerges through the creative process.' },
-      { title: 'Personal growth', description: 'Supporting individual needs and therapeutic goals.' }
+      { title: 'A safe space', description: 'Creating a welcoming and supportive environment.', shape: 'house' },
+      { title: 'Creative exploration', description: 'Experimenting with different materials and artistic techniques.', shape: 'sparkle' },
+      { title: 'Expression and reflection', description: 'Exploring what emerges through the creative process.', shape: 'cloudSpiral' },
+      { title: 'Personal growth', description: 'Supporting individual needs and therapeutic goals.', shape: 'anatomicalHeart' }
     ],
     cta: {
       phrase: 'Give a chance to Art therapy!',

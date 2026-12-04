@@ -97,7 +97,7 @@
     padding: 1rem 2rem;
     line-height: 2;
 }
-.navbar-list li {
+.navbar-menu-cont  .navbar-list li {
     padding-bottom: 0.5rem;
     text-align: right;
 }

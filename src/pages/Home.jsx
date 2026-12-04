@@ -4,6 +4,7 @@ import useSiteConfig from '../hooks/useSiteConfig';
 import { LayoutFreeform, Leaf, Paintbrush, Rainbow, School, School2, Shell, Sun, UserRoundGroup, Wand } from 'lucide-react';
 import Shape from '../components/Shape';
 import Reveal from '../components/Reveal';
+import Cta from '../components/Cta';
 
 function Home() {
     const siteConfig = useSiteConfig();
@@ -55,7 +56,7 @@ function Home() {
                     </div>
                 </Reveal>
             </div>
-            <Reveal>
+            {/* <Reveal> */}
                 <div className='home-services-divider-top' />
                 <div className='home-services'>
                     <div className='home-title title'>
@@ -78,7 +79,7 @@ function Home() {
                     </div>
                 </div>
                 <div className='home-services-divider-bottom' />
-            </Reveal>
+            {/* </Reveal> */}
             <Reveal>
                 <div className='home-about'>
                     <div className='home-title title'>
@@ -98,6 +99,9 @@ function Home() {
                         </div>
                     </div>
                 </div>
+            </Reveal>
+            <Reveal>
+                <Cta />
             </Reveal>
         </main>
     );
