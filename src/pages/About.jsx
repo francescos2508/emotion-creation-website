@@ -4,6 +4,7 @@ import Reveal from "../components/Reveal";
 import useSiteConfig from "../hooks/useSiteConfig";
 import Shape from "../components/Shape";
 import Cta from "../components/Cta";
+import { SiLefthook } from "@icons-pack/react-simple-icons";
 
 function About() {
   const siteConfig = useSiteConfig();
@@ -14,7 +15,7 @@ function About() {
       <div className="about-cont">
         <div className="about-text-cont">
           <div className="intro-text">
-            <div className="home-title title">
+            <div className="home-title">
               <span>{siteConfig.aboutmetitle}</span>
             </div>
             <div className="helloiam">
@@ -26,8 +27,15 @@ function About() {
             </div>
           </div>
         </div>
-        <div className="about-img-cont zoom-in">
-          <img className="about-img" alt={"Portrait of " + siteConfig.name} src={about.introduction.image} />
+        <div className="about-img-cont">
+          <div className="doodles-container">
+            <Shape shape={'butterfly'} style={{top: '10%', left: '5%', width: '7rem', height: '7rem'}} />
+            <Shape shape={'quote'} style={{top: '0%', left: '80%', width: '10rem', height: '10rem'}} />
+            <Shape shape={'waveVertical'} style={{top: '70%', left: '90%', width: '10rem', height: '10rem'}} />
+          </div>
+          <div className="about-img zoom-in">
+            <img alt={"Portrait of " + siteConfig.name} src={about.introduction.image} />
+          </div>
         </div>
       </div>
       <div className="intro-mantra title color-haze">
@@ -36,7 +44,7 @@ function About() {
         <div className='doodle-block'><Shape shape='quote' /></div>
       </div>
       <div className="about-story-cont">
-        <div className="home-title title">
+        <div className="home-title">
           <span>My journey</span>
         </div>
         <div className='map-cont color-haze'>
@@ -70,7 +78,9 @@ function About() {
           </div>
         </div>
         <div className="about-img-cont zoom-in">
-          <img className="about-img" alt={"Portrait of " + siteConfig.name} src={about.introduction.image} />
+          <div className="about-img zoom-in">
+            <img alt={"Portrait of " + siteConfig.name} src={about.introduction.image} />
+          </div>
         </div>
       </div>
       <Reveal>

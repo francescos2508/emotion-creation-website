@@ -35,8 +35,9 @@ export default function Shape({shape, orientation, color = 'var(--text)', style,
         paintBrush2: (<><path {...common} d="M27 72 L69 20 Q73 15 78 20 L82 24 Q86 28 81 33 L39 81 Q32 84 27 72Z" /><path {...common} d="M27 72 Q18 76 15 87 Q26 83 39 81 Q35 74 27 72Z" /><path {...common} d="M27 72 L39 81 M69 20 L81 33 M73 25 L78 29" /></>),
         paintBrush: (<><path {...common} d="M35 65 L69 20 Q73 15 78 20 L82 24 Q86 28 81 33 L47 76 Q40 80 35 65Z" /><path {...common} d="M35 65 Q25 64 17 73 Q10 81 9 91 Q21 87 33 83 Q43 80 47 76 Q42 68 35 65Z" /><path {...common} d="M35 65 Q40 69 47 76 M69 20 L81 33 M73 25 L78 29 M17 73 Q25 76 33 83" /></>),
         quote: (<><path {...common} d="M30 28 Q27 35 29 43" /><path {...common} d="M48 25 Q44 34 47 41" /></>),
-        cloudSpiral: ( <> <path {...common} d="M22 62 C13 62 10 54 14 46 C9 35 19 25 31 28 C36 14 54 13 63 25 C77 19 90 30 87 43 C98 53 89 66 77 66 L42 66 L29 82 L32 65 Z" /> <path {...common} d="M50 47 C58 38 68 45 63 54 C57 64 42 60 43 48 C44 35 61 31 70 40" /> </>
-),
+        cloudSpiral: ( <> <path {...common} d="M22 62 C13 62 10 54 14 46 C9 35 19 25 31 28 C36 14 54 13 63 25 C77 19 90 30 87 43 C98 53 89 66 77 66 L42 66 L29 82 L32 65 Z" /> <path {...common} d="M50 47 C58 38 68 45 63 54 C57 64 42 60 43 48 C44 35 61 31 70 40" /> </>),
+        waveVertical: (<><path {...common} d="M50 5 C15 25 85 30 50 50 C15 70 85 75 50 95" /></>),
+        butterfly: (<><path {...common} d="M49 48 C34 13 10 17 16 45 C19 59 35 62 49 52 C36 79 48 89 53 60 C68 82 87 70 82 49 C78 31 64 34 51 48Z" /><path {...common} d="M50 43 Q44 29 38 25 M52 43 Q60 28 67 25 M50 43 Q47 60 51 75" /></>),
     };
 
     return (

@@ -46,7 +46,7 @@ function Services() {
             </Reveal>
         )})}
         <Reveal>
-          <Cta className='services-cta' title={siteConfig.contactme.title} buttonText={siteConfig.contactme.buttonText} to={'/contact'} />
+          <Cta title={siteConfig.contactme.title} buttonText={siteConfig.contactme.buttonText} to={'/contact'} />
         </Reveal>
       </div>
     </main>

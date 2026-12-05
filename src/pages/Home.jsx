@@ -19,7 +19,7 @@ function Home() {
             </Reveal>
             <div className='home-body'>
                 <Reveal>
-                    <div className='home-title title'>
+                    <div className='home-title'>
                         <span>Explore with . . .</span>
                     </div>
                     <div className='art-resume-cont'>
@@ -40,8 +40,8 @@ function Home() {
                     </div>
                 </Reveal>
                 <Reveal>
-                    <Shape shape='flowerSmall' position={{top: 0, left: '5%'}} rotate={true} />
-                    <Shape shape='flower' position={{bottom: 0, right: '20%'}} rotate={true} />
+                    <Shape shape='flowerSmall' style={{top: 0, left: '5%'}} rotate={true} />
+                    <Shape shape='flower' style={{bottom: 0, right: '20%'}} rotate={true} />
                     <div className='home-phrase-cont color-haze'>
                         {/* <div className='home-phrase-pic'>
                             <div className='zoom-in'>
@@ -59,7 +59,7 @@ function Home() {
             {/* <Reveal> */}
                 <div className='home-services-divider-top' />
                 <div className='home-services'>
-                    <div className='home-title title'>
+                    <div className='home-title'>
                         <span>{siteConfig.servicestitle}</span>
                     </div>
                     <div className='home-services-cont'>
@@ -82,7 +82,7 @@ function Home() {
             {/* </Reveal> */}
             <Reveal>
                 <div className='home-about'>
-                    <div className='home-title title'>
+                    <div className='home-title'>
                         <span>{siteConfig.aboutmetitle}</span>
                     </div>
                     <div className='home-about-cont'>
