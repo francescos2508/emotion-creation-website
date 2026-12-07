@@ -12,12 +12,13 @@ function Home() {
     return (
         <main className='home'>
             <Reveal>
-                <div className='hero-section'>
+                <div className='home-hero'>
                     <img className='hero-background' src={siteConfig.image} />
-                    <h1 className='hero-tagline title'>{siteConfig.tagline}</h1>
+                    <span className='hero-tagline title'>{siteConfig.tagline}</span>
                 </div>
             </Reveal>
-            <div className='home-body'>
+
+            <div className='home-art-therapy'>
                 <Reveal>
                     <div className='home-title'>
                         <span>Explore with . . .</span>
@@ -42,44 +43,37 @@ function Home() {
                 <Reveal>
                     <Shape shape='flowerSmall' style={{top: 0, left: '5%'}} rotate={true} />
                     <Shape shape='flower' style={{bottom: 0, right: '20%'}} rotate={true} />
-                    <div className='home-phrase-cont color-haze'>
-                        {/* <div className='home-phrase-pic'>
-                            <div className='zoom-in'>
-                                <img src='/img/frase-home.webp' />
-                            </div>
-                        </div> */}
-                        <div className='home-phrase-p'>
-                            <h2 className='title'>Accompanying each child to discover new worlds</h2>
-                            <p className='text' dangerouslySetInnerHTML={{__html: siteConfig.introduction}} />
-                            <Button text={'Why Art Therapy?'} to={'/arttherapy'} />
-                        </div>
+                    <div className='home-phrase color-haze'>
+                        <span className='title'>Accompanying each child to discover new worlds</span>
+                        <p className='text' dangerouslySetInnerHTML={{__html: siteConfig.introduction}} />
+                        <Button text={'Why Art Therapy?'} to={'/arttherapy'} />
                     </div>
                 </Reveal>
             </div>
-            {/* <Reveal> */}
-                <div className='home-services-divider-top' />
-                <div className='home-services'>
-                    <div className='home-title'>
-                        <span>{siteConfig.servicestitle}</span>
-                    </div>
-                    <div className='home-services-cont'>
-                        {siteConfig.services && siteConfig.services.map((service) => {
-                            return (
-                                <div className='home-service-card' key={service.slug}>
-                                    <div className=''>
-                                        <img src={service.coverimage || service.image} alt={service.title} />
-                                    </div>
-                                    <span className='home-service-title title' dangerouslySetInnerHTML={{__html: service.title}} />
-                                </div>
-                            )
-                        })}
-                    </div>
-                    <div className=''>
-                        <Button text={'Explore'} to={'/services'} />
-                    </div>
+
+            <div className='home-services-divider-top' />
+            <div className='home-services'>
+                <div className='home-title'>
+                    <span>{siteConfig.servicestitle}</span>
                 </div>
-                <div className='home-services-divider-bottom' />
-            {/* </Reveal> */}
+                <div className='home-services-cont'>
+                    {siteConfig.services && siteConfig.services.map((service) => {
+                        return (
+                            <div className='home-service-card' key={service.slug}>
+                                <div className=''>
+                                    <img src={service.coverimage || service.image} alt={service.title} />
+                                </div>
+                                <span className='title' dangerouslySetInnerHTML={{__html: service.title}} />
+                            </div>
+                        )
+                    })}
+                </div>
+                <div className='home-explore-services'>
+                    <Button text={'Explore'} to={'/services'} />
+                </div>
+            </div>
+            <div className='home-services-divider-bottom' />
+
             <Reveal>
                 <div className='home-about'>
                     <div className='home-title'>

@@ -69,19 +69,19 @@ const siteConfig = {
       {
         id: 1,
         title: 'Mexico...',
-        bgName: 'mexico',
+        bgName: 'color-gdl',
         text: 'I was born in Guadalajara, Mexico, and since my childhood I have always been a curious and sensitive person who wanders and wonders through her world. Being raised in Mexico allowed me to understand that creativity is everywhere if you know where to look at. I have been working with children since I was 19 years old. I did school support, English teaching and after-school workshops, always starting from the idea that a personalized approach was the best way to help children. This has allowed me to explore and understand children\'s capabilities and needs. ',
       },
       {
         id: 2,
         title: '...Iceland...',
-        bgName: 'iceland',
+        bgName: 'color-iceland',
         text: 'In 2021 I moved to Reykjavík, Iceland, to study International Studies in Education. I lived for three years in the land of fire and ice, there I could learn the values of an ancient culture, the resilience of their people and how, from a young age, Icelanders find a sense of belonging in art.',
       },
       {
         id: 3,
         title: '...and now Barcelona!',
-        bgName: 'barcelona',
+        bgName: 'color-barna',
         text: 'After graduating, I started my master\'s degree in Art Therapy in Barcelona, Spain. Here is where I have found a home, surrounded by the beauty of its city landscapes, the artistic community and the opportunities it brings for families and their children.',
       },
       {
@@ -120,9 +120,9 @@ const siteConfig = {
       title: "Group sessions",
       description: "Group sessions are ideal for working on social and emotional development. The group acts as a microenvironment to help understand more of the child\'s experience in the outside world. The group's objectives will be determined by the participants\' needs.",
       infoperpoints: [
-        '45-75 mins',
-        'Inventing things to see',
-        'Let\'s hope it\'s going to be good',
+        '50-90 mins',
+        'Process intervention',
+        'up to 5 children',
       ],
       coverimage: '/img/Community-at.jpeg',
       image: '/img/service-2.webp',
@@ -132,9 +132,9 @@ const siteConfig = {
       title: "At-school workshops",
       description: "Creativity is essential for the development of healthy childhoods. At-school workshops are ideal for monthly sessions, where we can provide a space for expressive arts therapy exploration which is greatly beneficial for group dynamics.",
       infoperpoints: [
-        '45-75 mins',
-        'I don\'t know what to put here',
-        'Guess it will be at school',
+        '60-120 mins',
+        'Process intervention',
+        'After workshop report',
       ],
       coverimage: '/img/service-3.jpg',
       image: '/img/service-3.webp',

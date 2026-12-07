@@ -1,12 +1,9 @@
 
 import { NavLink } from 'react-router-dom';
 import './Navbar.css';
-import TypingEffect from './TypingEffect.jsx';
-import LanguageSelector from './LanguageSelector';
 import useSiteConfig from '../hooks/useSiteConfig.js';
 import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
-import Button from './Button.jsx';
 
 function Navbar() {
   const siteConfig = useSiteConfig();

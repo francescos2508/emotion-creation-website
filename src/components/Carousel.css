@@ -66,27 +66,17 @@
     border-radius: 100%;
     aspect-ratio: 1;
     cursor: pointer;
-    border: 2px solid var(--text);
+    border: 2px solid var(--color-text);
 }
 .carousel-dot.active {
-    background-color: var(--text);
+    background-color: var(--color-text);
 }
 .carousel-arrow {
     display: flex;
-    color: var(--text);
+    color: var(--color-text);
     border: none;
     background: transparent;
     cursor: pointer;
-}
-@media (max-width: 768px) {
-    .carousel-track {
-        margin-bottom: 0;
-    }
-    .carousel-commands {
-        position: relative;
-        bottom: 0;
-        opacity: 1!important;
-    }
 }
 .carousel-lightbox {
     position: fixed;
@@ -113,4 +103,14 @@
     border: none;
     color: white!important;
     cursor: pointer;
+}
+@media (max-width: 768px) {
+    .carousel-track {
+        margin-bottom: 0;
+    }
+    .carousel-commands {
+        position: relative;
+        bottom: 0;
+        opacity: 1!important;
+    }
 }

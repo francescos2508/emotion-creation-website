@@ -43,32 +43,22 @@ function ArtTherapy() {
                         </div>
                     </div>
                 }
+                
                 <div className='paragraphs-cont'>
                     <div className='paragraph rose'>
-                        {p1.subtitle && 
-                            <div className='subtitle title'><span>{p1.subtitle}</span></div>    
-                        }
-                        {p1.text && 
-                            <div className='paragraph-text'><p dangerouslySetInnerHTML={{__html: p1.text}} /></div>    
-                        }
+                        {p1.subtitle && <div className='subtitle title'><span>{p1.subtitle}</span></div> }
+                        {p1.text && <div className='paragraph-text'><p dangerouslySetInnerHTML={{__html: p1.text}} /></div> }
                     </div>
                     <div className='paragraph turquoise'>
-                        {p2.subtitle && 
-                            <div className='subtitle title'><span>{p2.subtitle}</span></div>    
-                        }
-                        {p2.text && 
-                            <div className='paragraph-text'><p dangerouslySetInnerHTML={{__html: p2.text}} /></div>    
-                        }
+                        {p2.subtitle && <div className='subtitle title'><span>{p2.subtitle}</span></div> }
+                        {p2.text && <div className='paragraph-text'><p dangerouslySetInnerHTML={{__html: p2.text}} /></div> }
                     </div>
                 </div>
                 <div className='paragraph-main color-haze'>
-                    {p2.subtitle && 
-                        <div className='subtitle title'><span>{p3.subtitle}</span></div>    
-                    }
-                    {p3.text && 
-                        <div className='paragraph-text'><p dangerouslySetInnerHTML={{__html: p3.text}} /></div>    
-                    }
+                    {p2.subtitle && <div className='subtitle title'><span>{p3.subtitle}</span></div> }
+                    {p3.text && <div className='paragraph-text'><p dangerouslySetInnerHTML={{__html: p3.text}} /></div> }
                 </div>
+
                 <Reveal>
                     <Cta />
                 </Reveal>

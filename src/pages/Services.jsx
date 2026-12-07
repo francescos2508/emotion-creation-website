@@ -18,12 +18,11 @@ function Services() {
           return (
             <Reveal key={service.title}>
               <div className='service-card'>
-                {service.image ? (
+                {service.coverimage ? (
                   <div className='service-picture-part'>
                     <div className='service-pic zoom-in' style={{clipPath: `url(#services--${service.slug})`, aspectRatio: '1 / 1'}}>
                         <img className='service-img' src={service.coverimage} />
                     </div>
-                    {/* <Carousel images={service.images} slideimgs={service.slideimgs}/> */}
                   </div>
                 ) : (
                   <div className="service-placeholder-cont">
@@ -40,7 +39,6 @@ function Services() {
                       {service.infoperpoints.map((info) => <li key={info}><Star size={15} />{info}  </li>)}
                     </ul>
                   }
-                  {/* <Button text={siteConfig.seemore} to={`/services/${service.slug}`} /> */}
                 </div>
               </div>
             </Reveal>

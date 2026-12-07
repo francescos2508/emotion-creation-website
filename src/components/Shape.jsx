@@ -1,4 +1,4 @@
-export default function Shape({shape, orientation, color = 'var(--text)', style, rotate = false}) {
+export default function Shape({shape, orientation, color = 'var(--color-text)', style, rotate = false}) {
     const viewBox = orientation === 'portrait'
         ? '0 0 400 500'
         : '0 0 500 400';

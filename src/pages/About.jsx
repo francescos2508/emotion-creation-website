@@ -11,7 +11,7 @@ function About() {
   // const about = siteConfig.about;
   const about = siteConfig.about2;
   return (
-    <main className="about-page">
+    <main>
       <div className="about-cont">
         <div className="about-text-cont">
           <div className="intro-text">
@@ -22,7 +22,7 @@ function About() {
               <span className="title">{about.introduction.helloiam}</span><br />
               <span className="typing-title title"><TypingEffect words={about.introduction.profession1} /></span>
             </div>
-            <div className="mywork">
+            <div className="mywork color-haze">
               <p dangerouslySetInnerHTML={{ __html: about.introduction.text2 }} />
             </div>
           </div>
@@ -55,7 +55,7 @@ function About() {
             return (
               <div key={paragraph.id} className="about-paragraph" style={{backgroundColor: `var(--${paragraph.bgName})`}}>
                 {paragraph.title && <h2 className="title">{paragraph.title}</h2>}
-                <p key={paragraph.title} dangerouslySetInnerHTML={{ __html: paragraph.text }} />
+                <p dangerouslySetInnerHTML={{ __html: paragraph.text }} />
               </div>
             );
           })}
@@ -68,16 +68,21 @@ function About() {
               <h2 dangerouslySetInnerHTML={{__html: about.paragraphs[3]?.text}} />
             </div>
             <br />
-            <div className="title">
+            <div>
               <span dangerouslySetInnerHTML={{__html: about.paragraphs[4]?.text}} />
             </div>
             <br />
-            <div className="title">
+            <div >
               <span dangerouslySetInnerHTML={{__html: about.paragraphs[5]?.text}} />
             </div>
           </div>
         </div>
         <div className="about-img-cont zoom-in">
+          <div className="doodles-container">
+            <Shape shape={'sparkle'} style={{top: '7%', left: '5%', width: '7rem', height: '7rem'}} />
+            <Shape shape={'quote'} style={{top: '0%', right: '0%', width: '10rem', height: '10rem'}} />
+            <Shape shape={'pencilScribble'} style={{top: '75%', left: '2%', width: '10rem', height: '10rem'}} />
+          </div>
           <div className="about-img zoom-in">
             <img alt={"Portrait of " + siteConfig.name} src={about.introduction.image} />
           </div>

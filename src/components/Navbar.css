@@ -3,14 +3,14 @@
     align-items: center;
     justify-content: space-between;
     padding: 1.5rem 2rem;
-    background-color: var(--secondary);
-    border-bottom: 1px solid var(--muted);
+    background-color: var(--color-secondary);
+    border-bottom: 1px solid var(--color-muted);
 }
 .navbar > nav {
     width: 100%;
 }
 .navbar-brand {
-    color: var(--text);
+    color: var(--color-text);
     display: flex;
     justify-content: center;
     flex-direction: column;
@@ -19,11 +19,11 @@
     font-weight: 700;
     font-size: 1.7rem;
     font-family: 'Schoolbell';
-    color: var(--background);
+    color: var(--color-background);
 }
 .nav-profession {
     font-size: 1.1rem;
-    color: var(--background);
+    color: var(--color-background);
 }
 .lng-links {
     text-align: right;
@@ -31,20 +31,15 @@
 .lng-button {
     background-color: transparent;
     border: none;
-    color: var(--background);
+    color: var(--color-background);
     cursor: pointer;
 }
 .lng-button.active { 
     font-weight: 700;
-    color: var(--primary);
-}
-@media (max-width: 768px) {
-    .navbar-brand { text-align: center; }
-    .lng-button { font-size: 0.9rem; }
-    .lng-links { text-align: center; }
+    color: var(--color-primary);
 }
 @keyframes marker {
-  0% {opacity: 0;} 50% {opacity: 1;} 100% {opacity: 0;}
+    0% {opacity: 0;} 50% {opacity: 1;} 100% {opacity: 0;}
 }
 .marker {
   animation: marker;
@@ -56,17 +51,17 @@
     display: flex;
     align-items: center;
     gap: 28px;
-    color: var(--background);
+    color: var(--color-background);
     align-self: center;
     justify-content: flex-end;
 }
 .navbar-link {
     text-decoration: none;
     position: relative;
-    color: var(--background)!important;
+    color: var(--color-background)!important;
 }
 .navbar-link.active {
-    color: var(--primary);
+    color: var(--color-primary);
     font-weight: 700;
 }
 .navbar-menu-cont.closing { animation: fadeOut 0.3s ease; }
@@ -76,7 +71,7 @@
     flex-direction: column;
     top: 0;
     right: 0;
-    background-color: var(--secondary);
+    background-color: var(--color-secondary);
     padding: 2rem;
     z-index: 999;
     height: 100%;
@@ -121,9 +116,6 @@
 @media (max-width: 768px) {
     .navbar > nav { width: auto; }
     .navbar {
-        align-items: flex-start;
-        flex-direction: row-reverse;
-        gap: 20px;
         padding: 20px 6%;
     }
     .navbar-links {
@@ -137,4 +129,10 @@
         width: 100%;
         text-align: center;
     }
+    .navbar-menu-cont .navbar-list li {
+        text-align: center;
+    }
+    .navbar-brand { text-align: center; }
+    .lng-button { font-size: 0.9rem; }
+    .lng-links { text-align: center; }
 }

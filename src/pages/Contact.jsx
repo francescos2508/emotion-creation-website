@@ -23,9 +23,6 @@ function Contact() {
                             <SiInstagram size={30} />
                             {siteConfig.contact.instagram && <span dangerouslySetInnerHTML={{__html: siteConfig.contact.instagram}} />}
                         </a>}
-                        {/* {siteConfig.contact.whatsapp_link && <a href={siteConfig.contact.whatsapp_link} className='contact-info' target="_blank" rel="noreferrer">
-                            <SiWhatsapp size={30} />
-                        </a>} */}
                     </div>
                 </div>
                 <div className='cont-send-email'>
