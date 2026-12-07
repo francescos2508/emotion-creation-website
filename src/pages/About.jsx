@@ -84,7 +84,7 @@ function About() {
             <Shape shape={'pencilScribble'} style={{top: '75%', left: '2%', width: '10rem', height: '10rem'}} />
           </div>
           <div className="about-img zoom-in">
-            <img alt={"Portrait of " + siteConfig.name} src={about.introduction.image} />
+            <img alt={"Portrait of " + siteConfig.name} src={about.introduction.image2} />
           </div>
         </div>
       </div>

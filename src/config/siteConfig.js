@@ -70,7 +70,7 @@ const siteConfig = {
         id: 1,
         title: 'Mexico...',
         bgName: 'color-gdl',
-        text: 'I was born in Guadalajara, Mexico, and since my childhood I have always been a curious and sensitive person who wanders and wonders through her world. Being raised in Mexico allowed me to understand that creativity is everywhere if you know where to look at. I have been working with children since I was 19 years old. I did school support, English teaching and after-school workshops, always starting from the idea that a personalized approach was the best way to help children. This has allowed me to explore and understand children\'s capabilities and needs. ',
+        text: 'I was born in Guadalajara, Mexico, and since my childhood I have always been a curious, sensitive and creative person. I have been working with children in school support, English teaching and after-school workshops since I was 19. I have always started from the idea that a personalized approach was the best way to accompany children. This has allowed me to explore and understand children\'s capabilities and needs.',
       },
       {
         id: 2,
@@ -87,7 +87,7 @@ const siteConfig = {
       {
         id: 4,
         title: '',
-        text: 'My career decisions have been taken with one purpose in mind: To allow children to discover the world on their own terms.',
+        text: 'My purpose: To allow children to discover the world on their own terms.',
       },
       {
         id: 5,

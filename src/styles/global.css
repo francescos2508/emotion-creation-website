@@ -35,9 +35,11 @@
   --color-black: black;
 
   /* haze colors */
-  --color-gdl: rgba(31, 174, 53, 0.65);
+  /* --color-gdl: rgba(31, 174, 53, 0.65); */
+  /* --color-barna: rgba(239, 161, 65, 0.87); */
+  --color-gdl: #C9DBCF;
   --color-iceland: rgba(143, 157, 239, 0.85);
-  --color-barna: rgba(239, 161, 65, 0.87);
+  --color-barna: #F5BDA2;
   --color-asia: rgba(46, 180, 203, 0.736);
   --color-mx-green: rgba(39, 203, 64, 0.819);
   --color-mx-red: rgba(212, 39, 33, 0.777);
