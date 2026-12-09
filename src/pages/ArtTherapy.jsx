@@ -14,7 +14,7 @@ function ArtTherapy() {
     const cta = siteConfig.arttherapy?.cta;
     return (
         <main>
-            <div className='at-title home-title color-haze'>
+            <div className='at-title home-title title color-haze'>
                 <span>{siteConfig.arttherapytitle}</span>
             </div>
             <div className='art-therapy-cont'>
@@ -43,7 +43,7 @@ function ArtTherapy() {
                         </div>
                     </div>
                 }
-                
+
                 <div className='paragraphs-cont'>
                     <div className='paragraph rose'>
                         {p1.subtitle && <div className='subtitle title'><span>{p1.subtitle}</span></div> }

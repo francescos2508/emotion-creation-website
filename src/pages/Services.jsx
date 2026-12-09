@@ -10,7 +10,7 @@ function Services() {
   const siteConfig = useSiteConfig();
   return (
     <main>
-      <div className='home-title'>
+      <div className='home-title title'>
         <span>{siteConfig.servicestitle}</span>
       </div>
       <div className='services-cont'>
@@ -32,7 +32,7 @@ function Services() {
                   </div>
                 )}
                 <div className='service-info'>
-                  <span className='service-title'>{service.title}</span>
+                  <span className='service-title title'>{service.title}</span>
                   <span className='service-desc' dangerouslySetInnerHTML={{__html: service.description}} />
                   {service.infoperpoints && 
                     <ul className='service-list'>

@@ -20,7 +20,7 @@ function Home() {
 
             <div className='home-art-therapy'>
                 <Reveal>
-                    <div className='home-title'>
+                    <div className='home-title title'>
                         <span>Explore with . . .</span>
                     </div>
                     <div className='art-resume-cont'>
@@ -53,7 +53,7 @@ function Home() {
 
             <div className='home-services-divider-top' />
             <div className='home-services'>
-                <div className='home-title'>
+                <div className='home-title title'>
                     <span>{siteConfig.servicestitle}</span>
                 </div>
                 <div className='home-services-cont'>
@@ -69,19 +69,19 @@ function Home() {
                     })}
                 </div>
                 <div className='home-explore-services'>
-                    <Button text={'Explore'} to={'/services'} />
+                    <Button className='button-reverse' text={'Explore'} to={'/services'} />
                 </div>
             </div>
             <div className='home-services-divider-bottom' />
 
             <Reveal>
                 <div className='home-about'>
-                    <div className='home-title'>
+                    <div className='home-title title'>
                         <span>{siteConfig.aboutmetitle}</span>
                     </div>
                     <div className='home-about-cont'>
                         <div className='home-about-img zoom-in'>
-                            <img src='/img/about-me-2.webp' />
+                            <img src={siteConfig.homeabout.image} />
                         </div>
                         <div className='home-about-body color-haze'>
                             <div className='doodle-block'><Shape shape='quote' /></div>

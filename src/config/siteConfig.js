@@ -3,11 +3,13 @@ const siteConfig = {
   profession: "Art Therapy and Education",
   tagline: "Giving shape to their emotions",
   introduction: "<strong>Emotion & Creation</strong> is born as a project to work alongside children's creativity. It is based on the principles of Art Therapy and Process-based art. Our main goal is to provide a safe space for each child to develop and explore their inner creative worlds.",
-  image: '/img/home.png',
+  // image: '/img/home.png',
+  image: '/img/homehero.webp',
   
   homeabout: {
     phrase: 'learning from around the world',
     buttonText: 'Know more about my story',
+    image: '/img/home-aboutme.webp',
   },
 
   // theme: {
@@ -63,7 +65,6 @@ const siteConfig = {
       text2: '<h2><strong class="title">My work</strong></h2> Art therapy from a humanistic approach based on Expressive Arts Therapy and Process-based art. Educator with an international and neurodivergent perspective. ',
       image: '/img/about-me-1.webp',
       image2: '/img/about-me-2.webp',
-      image3: '/img/about-me-3.webp',
     },
     paragraphs: [
       {

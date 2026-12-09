@@ -15,7 +15,7 @@ function About() {
       <div className="about-cont">
         <div className="about-text-cont">
           <div className="intro-text">
-            <div className="home-title">
+            <div className="home-title title">
               <span>{siteConfig.aboutmetitle}</span>
             </div>
             <div className="helloiam">
@@ -44,7 +44,7 @@ function About() {
         <div className='doodle-block'><Shape shape='quote' /></div>
       </div>
       <div className="about-story-cont">
-        <div className="home-title">
+        <div className="home-title title">
           <span>My journey</span>
         </div>
         <div className='map-cont color-haze'>

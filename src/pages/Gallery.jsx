@@ -20,7 +20,7 @@ function Gallery() {
 
     return (
         <main className='gallery'>
-            <div className='home-title'><span>Gallery</span></div>
+            <div className='home-title title'><span>Gallery</span></div>
             <div className='gallery-grid'>
                 {medias?.map((media, i) => {
                     return (
