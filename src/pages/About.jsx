@@ -8,8 +8,8 @@ import { SiLefthook } from "@icons-pack/react-simple-icons";
 
 function About() {
   const siteConfig = useSiteConfig();
-  // const about = siteConfig.about;
-  const about = siteConfig.about2;
+  const about = siteConfig.about;
+
   return (
     <main>
       <div className="about-cont">
@@ -20,7 +20,7 @@ function About() {
             </div>
             <div className="helloiam">
               <span className="title">{about.introduction.helloiam}</span><br />
-              <span className="typing-title title"><TypingEffect words={about.introduction.profession1} /></span>
+              <span className="typing-title title"><TypingEffect words={about.introduction.profession} /></span>
             </div>
             <div className="mywork color-haze">
               <p dangerouslySetInnerHTML={{ __html: about.introduction.text2 }} />
@@ -29,9 +29,9 @@ function About() {
         </div>
         <div className="about-img-cont">
           <div className="doodles-container">
-            <Shape shape={'butterfly'} style={{top: '10%', left: '5%', width: '7rem', height: '7rem'}} />
-            <Shape shape={'quote'} style={{top: '0%', left: '80%', width: '10rem', height: '10rem'}} />
-            <Shape shape={'waveVertical'} style={{top: '70%', left: '90%', width: '10rem', height: '10rem'}} />
+            <Shape shape={'butterfly'}  color='var(--color-asia)' style={{top: '10%', left: '5%', width: '7rem', height: '7rem'}} />
+            <Shape shape={'quote'}  color='var(--color-mx-red)' style={{top: '0%', left: '80%', width: '10rem', height: '10rem'}} />
+            <Shape shape={'waveVertical'} color='var(--color-mx-green)' style={{top: '70%', left: '90%', width: '10rem', height: '10rem'}} />
           </div>
           <div className="about-img zoom-in">
             <img alt={"Portrait of " + siteConfig.name} src={about.introduction.image} />
@@ -39,9 +39,9 @@ function About() {
         </div>
       </div>
       <div className="intro-mantra title color-haze">
-        <div className='doodle-block'><Shape shape='quote' /></div>
+        <div className='doodle-block'><Shape shape='quote' color="var(--color-accent)" /></div>
         <span dangerouslySetInnerHTML={{ __html: about.introduction.text }} />
-        <div className='doodle-block'><Shape shape='quote' /></div>
+        <div className='doodle-block'><Shape shape='quote' color="var(--color-accent)" /></div>
       </div>
       <div className="about-story-cont">
         <div className="home-title title">
@@ -68,20 +68,16 @@ function About() {
               <h2 dangerouslySetInnerHTML={{__html: about.paragraphs[3]?.text}} />
             </div>
             <br />
-            <div>
-              <span dangerouslySetInnerHTML={{__html: about.paragraphs[4]?.text}} />
-            </div>
+            <div><span dangerouslySetInnerHTML={{__html: about.paragraphs[4]?.text}} /></div>
             <br />
-            <div >
-              <span dangerouslySetInnerHTML={{__html: about.paragraphs[5]?.text}} />
-            </div>
+            <div ><span dangerouslySetInnerHTML={{__html: about.paragraphs[5]?.text}} /></div>
           </div>
         </div>
         <div className="about-img-cont zoom-in">
           <div className="doodles-container">
-            <Shape shape={'sparkle'} style={{top: '7%', left: '5%', width: '7rem', height: '7rem'}} />
-            <Shape shape={'quote'} style={{top: '0%', right: '0%', width: '10rem', height: '10rem'}} />
-            <Shape shape={'pencilScribble'} style={{top: '75%', left: '2%', width: '10rem', height: '10rem'}} />
+            <Shape shape={'sparkle'} color='var(--color-button)' style={{top: '7%', left: '5%', width: '7rem', height: '7rem'}} />
+            <Shape shape={'quote'} color='var(--color-mx-green)' style={{top: '0%', right: '0%', width: '10rem', height: '10rem'}} />
+            <Shape shape={'pencilScribble'} color='var(--color-barna)' style={{top: '75%', left: '2%', width: '10rem', height: '10rem'}} />
           </div>
           <div className="about-img zoom-in">
             <img alt={"Portrait of " + siteConfig.name} src={about.introduction.image2} />

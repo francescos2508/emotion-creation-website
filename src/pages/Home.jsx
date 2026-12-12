@@ -41,11 +41,11 @@ function Home() {
                     </div>
                 </Reveal>
                 <Reveal>
-                    <Shape shape='flowerSmall' style={{top: 0, left: '5%'}} rotate={true} />
-                    <Shape shape='flower' style={{bottom: 0, right: '20%'}} rotate={true} />
+                    <Shape shape='flowerSmall' style={{top: 0, left: '5%'}} rotate={true} color='var(--color-primary)' />
+                    <Shape shape='flower' style={{bottom: 0, right: '20%'}} rotate={true} color='var(--color-iceland)' />
                     <div className='home-phrase color-haze'>
-                        <span className='title'>Accompanying each child to discover new worlds</span>
-                        <p className='text' dangerouslySetInnerHTML={{__html: siteConfig.introduction}} />
+                        <span className='title'>{siteConfig.home_at.title}</span>
+                        <p className='text' dangerouslySetInnerHTML={{__html: siteConfig.home_at.text}} />
                         <Button text={'Why Art Therapy?'} to={'/arttherapy'} />
                     </div>
                 </Reveal>
@@ -84,12 +84,12 @@ function Home() {
                             <img src={siteConfig.homeabout.image} />
                         </div>
                         <div className='home-about-body color-haze'>
-                            <div className='doodle-block'><Shape shape='quote' /></div>
+                            <div className='doodle-block'><Shape shape='quote' color='var(--color-accent)' /></div>
                             <div className='intro-mantra title'>
-                                <span className='home-mantra' dangerouslySetInnerHTML={{__html: siteConfig.about.introduction.text}} />
+                                <span className='home-mantra' dangerouslySetInnerHTML={{__html: siteConfig.homeabout.phrase}} />
                             </div>
-                            <div className='doodle-block' style={{justifySelf: 'flex-end'}}><Shape shape='quote' /></div>
-                            <Button text={'Know more about my story'} to={'/about'} />
+                            <div className='doodle-block' style={{justifySelf: 'flex-end'}}><Shape shape='quote' color='var(--color-accent)' /></div>
+                            <Button text={siteConfig.homeabout.buttonText} to={'/about'} />
                         </div>
                     </div>
                 </div>

@@ -8,13 +8,19 @@ import Cta from '../components/Cta.jsx';
 
 function Services() {
   const siteConfig = useSiteConfig();
+  const doodles = [
+    [{shape: 'sun', color: 'var(--color-button)', top: '5%', left: '90%'}, {shape: 'sparkle', color: 'var(--color-primary)', top: '85%', left: '75%'}],
+    [{shape: 'smile', color: 'var(--color-mx-green)', top: '90%', left: '5%'}, {shape: 'cloud', color: 'var(--color-muted)', top: '0%', left: '85%'}],
+    [{shape: 'spiral', color: 'var(--color-mx-red)', top: '3%', left: '85%'}],
+  ];
+
   return (
     <main>
       <div className='home-title title'>
         <span>{siteConfig.servicestitle}</span>
       </div>
       <div className='services-cont'>
-        {siteConfig.services.map((service) => {
+        {siteConfig.services.map((service, idx) => {
           return (
             <Reveal key={service.title}>
               <div className='service-card'>
@@ -39,6 +45,11 @@ function Services() {
                       {service.infoperpoints.map((info) => <li key={info}><Star size={15} />{info}  </li>)}
                     </ul>
                   }
+                </div>
+                <div className='doodles-container'>
+                  {doodles[idx] && doodles[idx].map((doodle) => {
+                    return ( <Shape key={doodle.shape+doodle.top+doodle.left} shape={doodle.shape} color={doodle.color} style={{top: doodle.top, left: doodle.left}} />)
+                  })}
                 </div>
               </div>
             </Reveal>

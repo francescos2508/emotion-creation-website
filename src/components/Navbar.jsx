@@ -56,11 +56,6 @@ function Navbar() {
         <nav className='navbar-menu-icon' onClick={toggleMenu}><Menu /></nav>
       </nav>
       
-
-      {/* <nav className='navbar-contact'>
-        <Button text={siteConfig.contactbtn} to={'/contact'} />
-      </nav> */}
-
       {/* <nav className='lng-links'>
         <LanguageSelector />
       </nav> */}

@@ -2,35 +2,17 @@ const siteConfig = {
   name: "Emotion & Creation",
   profession: "Art Therapy and Education",
   tagline: "Giving shape to their emotions",
-  introduction: "<strong>Emotion & Creation</strong> is born as a project to work alongside children's creativity. It is based on the principles of Art Therapy and Process-based art. Our main goal is to provide a safe space for each child to develop and explore their inner creative worlds.",
-  // image: '/img/home.png',
+  home_at: {
+    title: 'Accompanying each child to discover new worlds',
+    text: "<strong>Emotion & Creation</strong> is born as a project to work alongside children's creativity. It is based on the principles of Art Therapy and Process-based art. Our main goal is to provide a safe space for each child to develop and explore their inner creative worlds.",
+  },
   image: '/img/homehero.webp',
   
   homeabout: {
-    phrase: 'learning from around the world',
+    phrase: 'I believe that we are all artists waiting to have a safe space to explore.',
     buttonText: 'Know more about my story',
     image: '/img/home-aboutme.webp',
   },
-
-  // theme: {
-    // primary: "#F5BDA2",
-    // secondary: "#4F6FC8",
-    // background: "#F8EFE6",
-    // text: "#3A78B6",
-    // muted: "#858982",
-    // accent: "#F9AECF",
-
-    // button: '#dec65e',
-    // mex: "#C9CE8C",
-    // ice: "#BBD4EA",
-
-    // primary: "#ecb44d",
-    // secondary: "#1b3a68",
-    // background: "#F7F7F2",
-    // text: "#3A78B6",
-    // muted: "#858982",
-    // accent: "#806080",
-  // },
 
   navigation: [
     // { label: "Home", path: "/" },
@@ -44,23 +26,8 @@ const siteConfig = {
 
   about: {
     introduction: {
-      helloiam: 'Hello, I\'m an',
-      text: 'I believe that we are all artists waiting to have a safe space to explore.',
-      text2: '<strong>My work:</strong> Art therapy from a humanistic approach based on Expressive Arts Therapy and Process-based art. Educator with an international and neurodivergent perspective. ',
-      image: '/img/private-sessions1.png',
-    },
-    paragraphs: [
-      'Since my childhood I have always been a curious and sensitive person who wanders and wonders through her world. I have been working with children since I was 19 years old, this has allowed me to explore and understand children\'s capabilities and needs. ',
-      'I was born and raised in Guadalajara, Mexico. Being raised in Mexico allowed me to understand that creativity is everywhere if you know where to look at. I lived there my whole life until 2021, when I moved to Reykjavík, Iceland to study International Studies in Education. I lived for three years in the land of fire and ice, there, I learned the values of an ancient culture, the resilience of their people and how, from a young age, Icelanders find a sense of belonging in art. After graduating, I started my master\'s degree in Art Therapy in Barcelona, Spain. I have found a home in Barcelona, surrounded by the beauty of its city landscapes, the artistic community and the opportunities it brings for families and their children.',
-      'My career decisions have been taken with one purpose in mind: To allow children to discover the world in their own terms. I have always seen the power of autonomy, inquisitive learning and self discovery as tools to shape bright minds. As an educator I see the need for non-directive spaces, where children can rely on their decisions, trust their environment and express freely. As an Art Therapist I build and protect the therapeutic bond I create with each participant. I serve as facilitator, highly valuing observation, listening and encouraging. I consider myself a creative, energetic and passionate person, who enjoys being able to provide these spaces to everyone!',
-    ]
-  },
-
-  about2: {
-    introduction: {
       helloiam: 'Hello, I\'m Regina,',
-      profession1: 'Art Therapist & Educator',
-      // profession2: 'Educator',
+      profession: 'Art Therapist & Educator',
       text: 'I believe that we are all artists waiting to have a safe space to explore.',
       text2: '<h2><strong class="title">My work</strong></h2> Art therapy from a humanistic approach based on Expressive Arts Therapy and Process-based art. Educator with an international and neurodivergent perspective. ',
       image: '/img/about-me-1.webp',
@@ -114,7 +81,6 @@ const siteConfig = {
         'Communication with caretakers',
       ],
       coverimage: '/img/privatesession-at.jpg',
-      image: '/img/private-sessions1.png',
     },
     {
       slug: 'community-groups',
@@ -126,7 +92,6 @@ const siteConfig = {
         'up to 5 children',
       ],
       coverimage: '/img/Community-at.jpeg',
-      image: '/img/service-2.webp',
     },
     {
       slug: 'at-school-workshops',
@@ -138,7 +103,6 @@ const siteConfig = {
         'After workshop report',
       ],
       coverimage: '/img/service-3.jpg',
-      image: '/img/service-3.webp',
     },
   ],
 
@@ -153,10 +117,6 @@ const siteConfig = {
       { title: 'Expression and reflection', description: 'Exploring what emerges through the creative process.', shape: 'cloudSpiral' },
       { title: 'Personal growth', description: 'Supporting individual needs and therapeutic goals.', shape: 'anatomicalHeart' }
     ],
-    cta: {
-      phrase: 'Give a chance to Art therapy!',
-      buttonText: 'Contact me →',
-    }
   },
 
   gallery: [
@@ -172,43 +132,43 @@ const siteConfig = {
     {
       id: 1,
       text: "It was amazing to work with Regina, she's really passionate about her job and knows how to treat people (especially kids) very well!",
-      name: 'Francesco',
+      name: 'FAKE Francesco',
       date: '08 nov 2026'
     },
     {
       id: 2,
       text: "Regina creates such a warm and welcoming environment. My daughter always felt comfortable expressing herself through art and creativity.",
-      name: 'Laura',
+      name: 'FAKE Laura',
       date: '15 oct 2026'
     },
     {
       id: 3,
       text: "A wonderful experience! Her patience, empathy and creativity make every session special. Highly recommended!",
-      name: 'Maria',
+      name: 'FAKE Maria',
       date: '22 sep 2026'
     },
     {
       id: 4,
       text: "I was impressed by how naturally she makes children feel safe and understood. A beautiful approach to emotional expression.",
-      name: 'Sofia',
+      name: 'FAKE Sofia',
       date: '28 aug 2026'
     },
     {
       id: 5,
       text: "Working with Regina has been incredibly valuable for our students. She has a natural ability to connect with children and encourage their creativity.",
-      name: 'Elena',
+      name: 'FAKE Elena',
       date: '10 sep 2026'
     },
     {
       id: 6,
       text: "Regina brings so much passion and sensitivity to her work. Every activity has a purpose, while still allowing children the freedom to explore and enjoy themselves.",
-      name: 'Andrea',
+      name: 'FAKE Andrea',
       date: '12 aug 2026'
     },
     {
       id: 7,
       text: "An inspiring and meaningful experience. We felt listened to and supported throughout the entire journey.",
-      name: 'Giulia',
+      name: 'FAKE Giulia',
       date: '03 jul 2026'
     }
   ],
@@ -221,15 +181,13 @@ const siteConfig = {
     // whatsapp_link: '',
   },
 
-  contactbtn : 'Contact',
-  seemore: 'See more',
-  contacttitle: 'Contact',
   servicestitle: 'How I work',
   aboutmetitle: 'About me',
   arttherapytitle: 'Why Art Therapy?',
   contactme: {
     title: 'Curious about art therapy?',
     buttonText: 'Let\'s talk',
+    to: '/contact'
   }
 };
 

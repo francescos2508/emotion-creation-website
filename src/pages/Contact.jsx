@@ -51,7 +51,7 @@ function Contact() {
         <main>
             <div className='contact-cont color-haze'>
                 <div className='contacts'>
-                    <span className='contact-title title'>Curious about art therapy?<br />Let's talk.</span>
+                    <span className='contact-title title'>{siteConfig.contactme.title}<br />{siteConfig.contactme.buttonText}</span>
                     <div className='social-cont'>
                         {siteConfig.contact.instagram_link && <a href={siteConfig.contact.instagram_link} className='contact-info' target="_blank" rel="noreferrer">                    
                             <SiInstagram size={30} />
