@@ -1236,6 +1236,10 @@ ul.service-list li {
   .home-service-card {
     width: 100%;
   }
+  .home-service-card > div {
+    display: flex;
+    justify-content: center;
+  }
   .home-service-card img {
     width: min(70%, 15rem);
     max-height: none;

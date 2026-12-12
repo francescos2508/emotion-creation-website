@@ -20,7 +20,7 @@ export default function Footer() {
                         {siteConfig.profession}
                     </span>
                     <br />
-                    <div className="doodle-block"><Shape shape={'heart'} style={{width: '4rem', height: '4rem', transform: 'rotate(-10deg)'}} color="var(--color-background)" /></div>
+                    <div className="doodle-block"><Shape shape={'heart'} style={{width: '4rem', height: '4rem', transform: 'rotate(-10deg)', marginTop: '1rem'}} color="var(--color-background)" /></div>
                 </div>
 
                 <div className="footer-contact">
