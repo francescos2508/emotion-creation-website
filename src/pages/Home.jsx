@@ -68,7 +68,7 @@ function Home() {
                         )
                     })}
                 </div>
-                <div className='home-explore-services'>
+                <div className='flex-center'>
                     <Button className='button-reverse' text={'Explore'} to={'/services'} />
                 </div>
             </div>
@@ -83,12 +83,12 @@ function Home() {
                         <div className='home-about-img zoom-in'>
                             <img src={siteConfig.homeabout.image} />
                         </div>
-                        <div className='home-about-body color-haze'>
+                        <div className='home-about-body flex-center color-haze'>
                             <div className='doodle-block'><Shape shape='quote' color='var(--color-accent)' /></div>
                             <div className='intro-mantra title'>
                                 <span className='home-mantra' dangerouslySetInnerHTML={{__html: siteConfig.homeabout.phrase}} />
                             </div>
-                            <div className='doodle-block' style={{justifySelf: 'flex-end'}}><Shape shape='quote' color='var(--color-accent)' /></div>
+                            <div className='doodle-block' style={{alignSelf: 'flex-end'}}><Shape shape='quoteClose' color='var(--color-accent)' /></div>
                             <Button text={siteConfig.homeabout.buttonText} to={'/about'} />
                         </div>
                     </div>

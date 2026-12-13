@@ -31,7 +31,7 @@ function About() {
           <div className="doodles-container">
             <Shape shape={'butterfly'}  color='var(--color-asia)' style={{top: '10%', left: '5%', width: '7rem', height: '7rem'}} />
             <Shape shape={'quote'}  color='var(--color-mx-red)' style={{top: '0%', left: '80%', width: '10rem', height: '10rem'}} />
-            <Shape shape={'waveVertical'} color='var(--color-mx-green)' style={{top: '70%', left: '90%', width: '10rem', height: '10rem'}} />
+            <Shape shape={'waveVertical'} color='var(--color-mx-green)' style={{top: '70%', left: '75%', width: '10rem', height: '10rem'}} />
           </div>
           <div className="about-img zoom-in">
             <img alt={"Portrait of " + siteConfig.name} src={about.introduction.image} />
@@ -41,7 +41,7 @@ function About() {
       <div className="intro-mantra title color-haze">
         <div className='doodle-block'><Shape shape='quote' color="var(--color-accent)" /></div>
         <span dangerouslySetInnerHTML={{ __html: about.introduction.text }} />
-        <div className='doodle-block'><Shape shape='quote' color="var(--color-accent)" /></div>
+        <div className='doodle-block'><Shape shape='quoteClose' color="var(--color-accent)" /></div>
       </div>
       <div className="about-story-cont">
         <div className="home-title title">
@@ -75,9 +75,9 @@ function About() {
         </div>
         <div className="about-img-cont zoom-in">
           <div className="doodles-container">
-            <Shape shape={'sparkle'} color='var(--color-button)' style={{top: '7%', left: '5%', width: '7rem', height: '7rem'}} />
+            <Shape shape={'sparkle'} color='var(--color-button)' style={{top: '7%', left: '0%', width: '7rem', height: '7rem'}} />
             <Shape shape={'quote'} color='var(--color-mx-green)' style={{top: '0%', right: '0%', width: '10rem', height: '10rem'}} />
-            <Shape shape={'pencilScribble'} color='var(--color-barna)' style={{top: '75%', left: '2%', width: '10rem', height: '10rem'}} />
+            <Shape shape={'pencilScribble'} color='var(--color-barna)' style={{bottom: '0%', left: '2%', width: '10rem', height: '10rem'}} />
           </div>
           <div className="about-img zoom-in">
             <img alt={"Portrait of " + siteConfig.name} src={about.introduction.image2} />

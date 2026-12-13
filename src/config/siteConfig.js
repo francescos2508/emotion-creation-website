@@ -1,9 +1,11 @@
 const siteConfig = {
   name: "Emotion & Creation",
   profession: "Art Therapy and Education",
-  tagline: "Giving shape to their emotions",
+  // tagline: "Giving shape to their emotions",
+  tagline: 'Accompanying each child to discover new worlds',
   home_at: {
-    title: 'Accompanying each child to discover new worlds',
+    // title: 'Accompanying each child to discover new worlds',
+    title: "Giving shape to their emotions",
     text: "<strong>Emotion & Creation</strong> is born as a project to work alongside children's creativity. It is based on the principles of Art Therapy and Process-based art. Our main goal is to provide a safe space for each child to develop and explore their inner creative worlds.",
   },
   image: '/img/homehero.webp',
@@ -80,7 +82,7 @@ const siteConfig = {
         'Individual times and dates',
         'Communication with caretakers',
       ],
-      coverimage: '/img/privatesession-at.jpg',
+      coverimage: '/img/service-1.jpg',
     },
     {
       slug: 'community-groups',
@@ -91,7 +93,7 @@ const siteConfig = {
         'Process intervention',
         'up to 5 children',
       ],
-      coverimage: '/img/Community-at.jpeg',
+      coverimage: '/img/service-2.jpeg',
     },
     {
       slug: 'at-school-workshops',
@@ -102,7 +104,7 @@ const siteConfig = {
         'Process intervention',
         'After workshop report',
       ],
-      coverimage: '/img/service-3.jpg',
+      coverimage: '/img/service-3.webp',
     },
   ],
 
@@ -120,12 +122,23 @@ const siteConfig = {
   },
 
   gallery: [
-    { src: '/img/gallery1.png'},
-    { src: '/img/gallery2.mov'},
-    { src: '/img/gallery3.webp'},
-    { src: '/img/gallery4.webp'},
-    { src: '/img/gallery5.webp'},
-    { src: '/img/gallery7.png'},
+    { src: '/img/gallery/gallery1.png'},
+    { src: '/img/gallery/gallery2.mov'},
+    { src: '/img/gallery/gallery3.webp'},
+    { src: '/img/gallery/gallery4.webp'},
+    { src: '/img/gallery/gallery8.png'},
+    { src: '/img/gallery/gallery6.png'},
+    { src: '/img/gallery/gallery7.png'},
+    { src: '/img/gallery/gallery5.webp'},
+    { src: '/img/gallery/gallery9.mov'},
+    { src: '/img/gallery/gallery10.webp'},
+    { src: '/img/gallery/gallery11.webp'},
+    { src: '/img/gallery/gallery12.webp'},
+    { src: '/img/gallery/gallery13.webp'},
+    { src: '/img/gallery/gallery14.mov'},
+    { src: '/img/gallery/gallery15.webp'},
+    { src: '/img/gallery/gallery16.mov'},
+    { src: '/img/gallery/gallery17.mov'},
   ],
 
   reviews: [
@@ -186,7 +199,7 @@ const siteConfig = {
   arttherapytitle: 'Why Art Therapy?',
   contactme: {
     title: 'Curious about art therapy?',
-    buttonText: 'Let\'s talk',
+    buttonText: 'Let\'s connect!',
     to: '/contact'
   }
 };

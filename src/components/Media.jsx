@@ -12,7 +12,7 @@ export default function Media({src, mediatype, alt=''}) {
     return (
         <div className={mediatype === 'video' ? "media video" : 'media'}>
             {mediatype === 'video' ? (
-                <video src={src} poster={posterPath} />
+                <video src={src} muted poster={posterPath} />
             ) : (
                 <img src={src} alt={alt} />
             )}

@@ -44,7 +44,7 @@ export default function LightBox({ src, mediatype, onClose, onPrevious, onNext, 
             {onPrevious && <button onClick={(e) => {e.stopPropagation(); onPrevious(); }} className="lightbox-prev" aria-label="Previous content"><ChevronLeft /></button>}
             <div className="lightbox-content" key={src} onClick={(e) => e.stopPropagation()}>
                 {mediatype === 'video' ? (
-                    <video src={src} preload="metadata" controls poster={posterPath} />
+                    <video src={src} preload="metadata" muted autoPlay loop controls poster={posterPath} />
                 ) : (
                     <img src={src} alt={alt} />
                 )}

@@ -10,7 +10,7 @@ export default function Cta({title, text, buttonText, to, className}) {
     if (!className) className = 'color-haze bg-mexico';
 
     return (
-        <section className={`cta ${className}`}>
+        <section className={`cta flex-center ${className}`}>
             <h2 className="cta-title title">{title}</h2>
             {text && <p>{text}</p>}
             <Button text={buttonText} to={to} />

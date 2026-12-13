@@ -11,7 +11,6 @@ function ArtTherapy() {
     const p2 = siteConfig.arttherapy?.paragraph2;
     const p3 = siteConfig.arttherapy?.paragraph3;
     const timeline = siteConfig.arttherapy?.timeline;
-    const cta = siteConfig.arttherapy?.cta;
     return (
         <main>
             <div className='at-title home-title title color-haze'>
@@ -59,10 +58,10 @@ function ArtTherapy() {
                     {p3.text && <div className='paragraph-text'><p dangerouslySetInnerHTML={{__html: p3.text}} /></div> }
                 </div>
 
-                <Reveal>
-                    <Cta />
-                </Reveal>
             </div>
+            {/* <Reveal> */}
+                <Cta />
+            {/* </Reveal> */}
         </main>
     );
 }
