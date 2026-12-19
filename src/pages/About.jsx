@@ -4,7 +4,8 @@ import Reveal from "../components/Reveal";
 import useSiteConfig from "../hooks/useSiteConfig";
 import Shape from "../components/Shape";
 import Cta from "../components/Cta";
-import { SiLefthook } from "@icons-pack/react-simple-icons";
+import SEO from "../components/SEO";
+
 
 function About() {
   const siteConfig = useSiteConfig();
@@ -12,6 +13,10 @@ function About() {
 
   return (
     <main>
+      <SEO 
+        title="About Regina Ledesma Galicia | Art Therapist"
+        description="Meet Regina Ledesma Galicia and discover her approach to art therapy, creativity and emotional expression for children in Barcelona."
+      />
       <div className="about-cont">
         <div className="about-text-cont">
           <div className="intro-text">

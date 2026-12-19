@@ -20,6 +20,10 @@ function Gallery() {
 
     return (
         <main className='gallery'>
+            <SEO 
+                title="Art Therapy Activities and Creative Workshops | Barcelonas"
+                description="Explore photos of creative activities, art projects and workshops that encourage children's imagination and self-expression."
+            />
             <div className='home-title title'><span>Gallery</span></div>
             <div className='gallery-grid'>
                 {medias?.map((media, i) => {

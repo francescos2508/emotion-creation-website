@@ -5,6 +5,7 @@ import Reveal from '../components/Reveal.jsx';
 import useSiteConfig from '../hooks/useSiteConfig.js';
 import Shape from '../components/Shape.jsx';
 import Cta from '../components/Cta.jsx';
+import SEO from '../components/SEO.jsx';
 
 function Services() {
   const siteConfig = useSiteConfig();
@@ -16,6 +17,10 @@ function Services() {
 
   return (
     <main>
+      <SEO 
+        title="Art Therapy Sessions and Workshops for Children | Barcelona"
+        description="Explore individual art therapy sessions and small-group creative workshops for children in Barcelona."
+      />
       <div className='home-title title'>
         <span>{siteConfig.servicestitle}</span>
       </div>

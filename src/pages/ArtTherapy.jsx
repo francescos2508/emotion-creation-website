@@ -1,6 +1,7 @@
 import Button from '../components/Button.jsx';
 import Cta from '../components/Cta.jsx';
 import Reveal from '../components/Reveal.jsx';
+import SEO from '../components/SEO.jsx';
 import Shape from '../components/Shape.jsx';
 import useSiteConfig from '../hooks/useSiteConfig.js';
 
@@ -13,6 +14,10 @@ function ArtTherapy() {
     const timeline = siteConfig.arttherapy?.timeline;
     return (
         <main>
+            <SEO 
+                title="What Is Art Therapy for Children? | Barcelona"
+                description="Discover what art therapy is and how creative activities can offer children opportunities for expression, exploration and personal growth."
+            />
             <div className='at-title home-title title color-haze'>
                 <span>{siteConfig.arttherapytitle}</span>
             </div>

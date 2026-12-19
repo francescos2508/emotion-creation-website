@@ -49,6 +49,10 @@ function Contact() {
 
     return (
         <main>
+            <SEO 
+                title="Contact Regina Ledesma Galicia | Barcelona"
+                description="Get in touch with Regina Ledesma Galicia to learn more about children's art therapy sessions and creative workshops in Barcelona."
+            />
             <div className='contact-cont color-haze'>
                 <div className='contacts'>
                     <span className='contact-title title'>{siteConfig.contactme.title}<br />{siteConfig.contactme.buttonText}</span>

@@ -5,18 +5,56 @@ import { LayoutFreeform, Leaf, Paintbrush, Rainbow, School, School2, Shell, Sun,
 import Shape from '../components/Shape';
 import Reveal from '../components/Reveal';
 import Cta from '../components/Cta';
+import { useEffect, useState } from 'react';
+import SEO from '../components/SEO';
 
 function Home() {
     const siteConfig = useSiteConfig();
+    const slides = siteConfig.homecarousel;
+    const [idx, setIdx] = useState(0);
+    
+    useEffect(() => {
+        const interval = setInterval(() => {
+            setIdx((prev) => (prev + 1) % slides.length);
+        }, 8000);  /* if you change this, then change also the transition in global.css (.hero-slide img) to keep them sychronized */
+
+        return () => clearInterval(interval);
+    }, [slides.length]);
+
+    
 
     return (
         <main className='home'>
-            <Reveal>
-                <div className='home-hero'>
-                    <img className='hero-background' src={siteConfig.image} />
-                    <span className='hero-tagline title'>{siteConfig.tagline}</span>
+            <SEO 
+                title="Children's Art Therapy in Barcelona | Regina Ledesma Galicia"
+                description="Discover creative art therapy sessions and workshops for children in Barcelona. Explore creativity, expression and connection."
+            />
+
+            {/* <div className='home-hero'>
+                <img className='hero-background' src={siteConfig.image} />
+                <span className='hero-tagline title'>{siteConfig.tagline}</span>
+            </div> */}
+
+            <div className='hero-carousel'>
+                <div className="hero-track">
+                    {slides && slides.map((img, i) => {
+                        return (
+                            <div className={`hero-slide ${idx === i ? 'active' : ''}`} key={img.src}>
+                                <img className='hero-img' src={img.src} />
+                                <span className='hero-tagline title'>{img.text}</span>
+                            </div>
+                        )
+                    })}
+                    {/* <div className='hero-slide'>
+                        <img className='hero-img' src={siteConfig.image} />
+                        <span className='hero-tagline title'>{siteConfig.tagline}</span>
+                    </div>
+                    <div className='hero-slide'>
+                        <img className='hero-img' src={siteConfig.gallery[5].src} />
+                        <span className='hero-tagline title'>pippo</span>
+                    </div> */}
                 </div>
-            </Reveal>
+            </div>
 
             <div className='home-art-therapy'>
                 <Reveal>
